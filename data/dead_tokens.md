@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7541)
+## greenhouse (7543)
 hingehealth
 maven
 spring
@@ -449,14 +449,16 @@ azenia
 aztec
 aztecgroup
 azumo
+azuritypharmaceuticalsindia
+b12
 babbel
-babylist
+babelstreet
+backblaze
 backlight
 baincapitalventures
 ballotready
 balto
 bam
-bamboohr17
 bancopan
 bandwidth
 banyaninfrastructure
