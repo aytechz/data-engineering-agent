@@ -449,16 +449,16 @@ azenia
 aztec
 aztecgroup
 azumo
-b2c2
 babbel
 babylist
+babyzone
+backblaze
 backlight
 baincapitalventures
 ballotready
 balto
 bam
 bamboohr17
-bancopan
 bandwidth
 banyaninfrastructure
 banyansecurity
@@ -7545,7 +7545,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2953)
+## lever (2954)
 netflix
 shopify
 github
@@ -8589,6 +8589,7 @@ getcenter
 getfable
 getjerry
 getjones
+getlabs
 getlago
 getmetronome
 getmulberry
