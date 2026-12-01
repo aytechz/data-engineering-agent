@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7542)
+## greenhouse (7543)
 hingehealth
 maven
 spring
@@ -235,12 +235,12 @@ allinternal
 allscripts
 allturtles
 alma
+alma31
 aloft
 alpenlabs
 alphaalternatives
 alphaawmeur
 alphahawaii
-alphasights
 alpineinternships
 alpineinvestors
 alt
@@ -339,7 +339,7 @@ aprioritechnologies
 aptible
 aptopayments
 aptos
-aptoslabs
+aptportfolio
 aputure
 aquant
 aquia
@@ -446,20 +446,21 @@ axiomquant
 axioshq1
 axisapp
 axissecurity
-axs
+axsometherapeutics
 ayun
 azenia
 aztec
 aztecgroup
 azumo
-b12
 babbel
-babylist
 backlight
 baincapitalventures
 ballotready
 balto
 bam
+bamboohr17
+bancopan
+bandwidth
 banyaninfrastructure
 banyansecurity
 banyansoftware
@@ -7545,7 +7546,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2979)
+## lever (2982)
 netflix
 shopify
 github
@@ -7589,9 +7590,12 @@ upstart
 nuro2
 anysignal
 aofl
-levelai
+eqbank
+go-cloudforce
+hermeus
 shieldai
 teleo
+verygoodsecurity
 10up-2
 174powerglobal
 1776
@@ -7628,6 +7632,7 @@ academy
 acala
 acast
 accesso
+accesssoftek
 accompanyhealth
 accrue
 accurate
@@ -7691,9 +7696,9 @@ alice
 alictus
 alida
 alignable
+alimentiv-2
 alkymi
 allata
-allears-vet
 alliance
 allinbits
 allstripes
@@ -7712,6 +7717,7 @@ amberflo
 ambrook
 amerisave
 amiri
+amityfdn
 amobee
 amplitude
 ams-corp
@@ -7733,13 +7739,11 @@ anjuna
 anlatan
 annalise
 anomalo
-anotherco
 anovium
 ansira
 anthropic
 anticapital
 antisocialsocialcapital
-anybotics
 anyperk
 anyroad
 anyscale
@@ -7769,6 +7773,7 @@ appliedminds
 applike
 applovin
 applyboard
+applydigital
 appsilon
 apptegy
 apptimize
@@ -7997,7 +8002,6 @@ brightwheel
 brimstone
 brimstoneenergy
 brinc
-brindleyengineering
 broadwaytechnology
 brotherhoodcrusade
 bssp
@@ -8299,6 +8303,7 @@ deltadental
 delv
 demiurgestudios
 density
+deputy
 desafiolatam
 desbytech
 descript-2
@@ -8426,7 +8431,6 @@ epicio
 epifi
 episci
 equiphealth
-espace
 esper-3
 espresso
 estenda
@@ -8552,7 +8556,6 @@ foundry-ai
 fourth
 foxen
 foxtrotco
-fp
 fractional
 framework
 franklinai
@@ -8610,6 +8613,7 @@ getmulberry
 getmysa
 getpatch
 getsquire
+getzuma
 ghcorps
 ghjadvisors
 gigster
@@ -8859,7 +8863,6 @@ interfolio
 interiormarketinggroup
 interlude
 internationalbudget
-intersect
 intersectpower
 intive
 intouchgroup
@@ -9048,7 +9051,6 @@ levvel
 lexingtonmedical
 liberatii
 lifen
-lifestance
 lightci
 lillio
 limberhealth
@@ -10094,6 +10096,7 @@ symmetryinvestments
 symmetrysystems
 synapseint
 synmax
+synolotx
 synthetaic
 t1
 t6talentpartners
@@ -10288,6 +10291,7 @@ trustyou
 truveris
 trycourier
 tryriot
+tsmg
 tubularlabs
 tuftandneedle
 tul
@@ -10526,12 +10530,13 @@ zurigroup
 zuru
 zuva
 
-## ashby (1023)
+## ashby (1024)
 mercury
 together
 replicate
 arc
 raycast
+zed
 val
 clay
 anthropic
@@ -10761,6 +10766,7 @@ crunchdao
 cryptio
 cubist
 cultureai
+cursor
 cybersyn
 cybret
 cydea
@@ -11270,7 +11276,6 @@ rattle
 ravio
 readme
 real
-realfast
 rebuy
 reddit
 reference
