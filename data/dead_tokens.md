@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7543)
+## greenhouse (7547)
 hingehealth
 maven
 spring
@@ -446,19 +446,23 @@ axiomquant
 axioshq1
 axisapp
 axissecurity
+axq
 axsometherapeutics
 ayun
 azenia
 aztec
 aztecgroup
 azumo
+azuritypharmaceuticals
+azuritypharmaceuticalsindia
+b2c2
 babbel
+babelstreet
 backlight
 baincapitalventures
 ballotready
 balto
 bam
-bamboohr17
 bancopan
 bandwidth
 banyaninfrastructure
@@ -7546,7 +7550,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2982)
+## lever (2978)
 netflix
 shopify
 github
@@ -7590,12 +7594,8 @@ upstart
 nuro2
 anysignal
 aofl
-eqbank
-go-cloudforce
-hermeus
 shieldai
 teleo
-verygoodsecurity
 10up-2
 174powerglobal
 1776
@@ -7632,7 +7632,6 @@ academy
 acala
 acast
 accesso
-accesssoftek
 accompanyhealth
 accrue
 accurate
@@ -7696,7 +7695,6 @@ alice
 alictus
 alida
 alignable
-alimentiv-2
 alkymi
 allata
 alliance
@@ -7707,7 +7705,6 @@ alpineimmunesciences
 altoida
 altrio
 aluna
-alveotechnologies
 amaro
 amaze
 amberbio
@@ -7717,7 +7714,6 @@ amberflo
 ambrook
 amerisave
 amiri
-amityfdn
 amobee
 amplitude
 ams-corp
@@ -7773,7 +7769,6 @@ appliedminds
 applike
 applovin
 applyboard
-applydigital
 appsilon
 apptegy
 apptimize
@@ -8656,6 +8651,7 @@ gorillalogic
 goshippo
 gotit
 gotogroup
+gouspack
 govini
 gowanco
 gpsfx
@@ -8742,6 +8738,7 @@ herbl
 heretic-fund
 hexa
 hexagonusfederal
+heyjane
 hicleo
 highfidelity
 highlight
@@ -9338,6 +9335,7 @@ nightfall
 nilc
 nimbleai
 nimblerx
+nimbus
 nio
 nisum
 nithio
@@ -9622,6 +9620,7 @@ projectcallisto
 projector-2
 projectyx
 promaxo
+prometheanworld
 pronto-ai
 propelplm
 protegrity
@@ -9773,6 +9772,7 @@ revzilla
 rewatch
 rideos
 ridereport
+ridezum
 ridwell
 riftfinance
 riley
@@ -9882,6 +9882,7 @@ secondfrontsystems
 section
 secureframe
 securityinnovation
+seedify-fund
 seekai
 seesaw
 seifdn
@@ -10075,7 +10076,6 @@ supernoya-logistics
 superpedestrian
 supportninja
 surfshark
-surglogs
 sustain-cert
 swaniti
 swappie
@@ -10096,7 +10096,6 @@ symmetryinvestments
 symmetrysystems
 synapseint
 synmax
-synolotx
 synthetaic
 t1
 t6talentpartners
@@ -10291,7 +10290,6 @@ trustyou
 truveris
 trycourier
 tryriot
-tsmg
 tubularlabs
 tuftandneedle
 tul
@@ -10306,7 +10304,6 @@ twelvelabs
 twentyfirstcenturybrand
 twisp
 twitch
-txidigital
 typology
 uberflip
 ubiminds
@@ -10365,8 +10362,10 @@ veefriends
 veho
 veir
 verafin
+verdigris
 vericred
 verisart
+verisinsights
 veritasinv
 verity
 vero
@@ -10423,6 +10422,7 @@ vrsystems
 vtex
 vts
 vvt
+waabi
 wahi
 waitrapp
 waitwhat
@@ -10530,7 +10530,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1024)
+## ashby (1027)
 mercury
 together
 replicate
@@ -10668,6 +10668,7 @@ bonfire
 boomandbucket
 boon
 boost
+botanictonics
 breadboard
 bridge
 brightmeds
@@ -10918,6 +10919,7 @@ getpluto
 getshogun
 gitpod
 gitstart
+gladia
 glyphic
 go-augment
 goanagram
@@ -11083,7 +11085,6 @@ maxrewards
 meadowmemorials
 medal
 medbill-ai
-mednet
 medscout
 medsender
 meetpace
@@ -11251,6 +11252,7 @@ projectgrowth
 proofofplay
 proofs
 propagate
+propelus
 prorata
 protectai
 protochain
@@ -11390,6 +11392,7 @@ stealthventurecapitalfirm
 stelolabs
 stemma
 stimulus
+stora
 stratum-ai
 street-diligence
 structionsite
