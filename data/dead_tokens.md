@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7547)
+## greenhouse (7545)
 hingehealth
 maven
 spring
@@ -164,12 +164,14 @@ adahealth
 adamosecurity
 adaptive3d
 adaptivewater
+adaugeohealthcare
 addatainitiative
 adelphigraduatecareers
 adelphiresearch
 adheretech
 adhocexternal
 adhocteam
+adicettherapeuticsinc
 adim
 adjacentservices
 admarketplaceinc
@@ -446,18 +448,14 @@ axiomquant
 axioshq1
 axisapp
 axissecurity
-axq
-axsometherapeutics
 ayun
 azenia
 aztec
 aztecgroup
 azumo
-azuritypharmaceuticals
-azuritypharmaceuticalsindia
-b2c2
 babbel
 babelstreet
+backblaze
 backlight
 baincapitalventures
 ballotready
@@ -7550,7 +7548,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2978)
+## lever (3003)
 netflix
 shopify
 github
@@ -7594,6 +7592,7 @@ upstart
 nuro2
 anysignal
 aofl
+firemon
 shieldai
 teleo
 10up-2
@@ -7671,6 +7670,7 @@ aifund
 aigen
 ailens
 aira
+airalo
 aircall
 airdna
 airhouse
@@ -7692,6 +7692,7 @@ aleysian
 algolia
 algotive
 alice
+alice-bob
 alictus
 alida
 alignable
@@ -7702,6 +7703,7 @@ allinbits
 allstripes
 allworknow
 alpineimmunesciences
+altarum
 altoida
 altrio
 aluna
@@ -7888,6 +7890,7 @@ bedrockocean
 beemenergy
 beetalents
 bellhops
+bellotalabs
 belong
 belonghome
 benchsci
@@ -7923,6 +7926,7 @@ bitrise
 bitwiseinvestments
 bixal
 bizlibrary
+bkln
 black-white-zebra
 blackcloak
 blackcrow
@@ -7978,12 +7982,14 @@ boulevard
 bound
 boweryfarming
 box
+boxbot
 brainnest
 brainstorminc
 brand-knew
 braveventurelabs
 brazoderecho
 breakwatertech
+brevo
 brewbike
 brewbird
 bridge
@@ -8018,6 +8024,7 @@ burga
 burnt
 burro
 busaracenter
+businesswire
 bustle
 butcherbox
 butterpayments
@@ -8059,6 +8066,7 @@ carta
 cartodb
 cartography
 casa
+cascade-climate
 casdincapital
 casetext
 cashrewards
@@ -8176,6 +8184,7 @@ commonlit
 communityboost
 companyon
 compasslexecon
+compassx
 complex
 comply
 composer
@@ -8239,6 +8248,7 @@ cruise
 crunchbase
 crusoeenergy
 cruxinformatics
+crypto
 crypto-innovation
 csaassociates
 culdesac
@@ -8494,6 +8504,7 @@ firewoodmarketing
 firmex
 firsthand
 firstround
+fiscalnote
 fishtownanalytics
 fitbod
 fitifyworkouts
@@ -8783,7 +8794,6 @@ huckleberrylabs
 huma
 human-protocol-foundation
 humanapi
-humanetech
 humanfirst
 humansecurity
 humi-2
@@ -8899,6 +8909,7 @@ jellysmack
 jina-ai
 jiostar
 jobcase
+jobgether
 jockmkt
 joebiden
 joinclubhouse
@@ -9154,6 +9165,7 @@ maplemedia
 mapsbcorp
 marcopolo
 marcusmillichap
+margo-group
 margueritecaseyfoundation
 maribelhealth
 markato
@@ -9226,7 +9238,6 @@ mindbloom
 mindsdb
 mineral
 minimumltd
-minted
 minthouse
 mirai-foods
 mirror
@@ -9693,6 +9704,7 @@ rapiddeploy
 rappi
 raptormaps
 raptstudio
+raptv
 rarible
 ratemyagent
 raven
@@ -9833,6 +9845,7 @@ saagie
 safeai
 safelease
 safetyculture-2
+safran-ai
 saga-xyz
 sagana
 sage-growth
@@ -9882,7 +9895,6 @@ secondfrontsystems
 section
 secureframe
 securityinnovation
-seedify-fund
 seekai
 seesaw
 seifdn
@@ -9918,6 +9930,7 @@ shiru
 shop-canal
 shopreli
 showcaseidx
+shyftlabs
 sidebench
 sidequest
 siepe
@@ -9936,6 +9949,7 @@ simplebet
 simplehabit
 simpli-2
 simplybusiness
+simulmedia
 siren-bio
 sirnaomics
 siteminder
@@ -9964,6 +9978,7 @@ snacknation
 snackpass
 snapcommerce
 snapdocs
+snaplogic
 snif
 snowfork
 snowplow
@@ -9971,6 +9986,7 @@ snowplowanalytics
 socialchorus
 socialtables
 softrams
+solfl
 soloavt
 solutionsjournalism
 solutuslegal
@@ -9990,7 +10006,9 @@ spacemaker
 spacetecpartners
 sparkclimatesolutions
 sparkfund
+spawglass
 speakeasyapi
+spear
 spectral
 spekit
 spendesk
@@ -10040,6 +10058,7 @@ stickermule
 stimlabs
 stockpile
 stoic
+storiogroup
 stormforge
 storygrounds
 storyprotocol
@@ -10071,6 +10090,7 @@ sunnova
 sunpower
 suntribegroup
 super-com
+supermove
 supernovacompanies
 supernoya-logistics
 superpedestrian
@@ -10133,6 +10153,7 @@ tealbook
 tealium
 teameven
 teampilot
+teamshares
 techflow
 techmatters
 technexus
@@ -10183,8 +10204,10 @@ themuse
 thenotcompany
 thentwrk
 thenudge
+theodo
 theorem
 theoremonellc
+theorycraftgames
 thepillclub
 therabodycorp
 therecount
@@ -10201,6 +10224,7 @@ thinair
 thinkcyte
 thinkful
 thinkhr
+thinkingbox
 thinkon
 thinkstermath
 third-city-christian-church
@@ -10268,7 +10292,6 @@ trengobv
 trilogyfederal
 trio
 trip-ninja
-tripalink
 tripleblind
 triplebyte
 triplewhale
@@ -10362,10 +10385,9 @@ veefriends
 veho
 veir
 verafin
-verdigris
+vergesense
 vericred
 verisart
-verisinsights
 veritasinv
 verity
 vero
@@ -10422,7 +10444,6 @@ vrsystems
 vtex
 vts
 vvt
-waabi
 wahi
 waitrapp
 waitwhat
@@ -10474,6 +10495,7 @@ workos
 workramp
 woven-planet
 wristcheck
+wyetechllc
 wyld
 wyze
 x1creditcard
@@ -10510,6 +10532,7 @@ zentail
 zenysis
 zeotap
 zeplin
+zerion
 zerocater
 zerofox
 zerohomes
@@ -10530,7 +10553,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1027)
+## ashby (1026)
 mercury
 together
 replicate
@@ -10704,9 +10727,9 @@ chainopera
 chapter
 characterbio
 charlie
+chattermill
 chillchat
 chipstack
-choco
 chronosphere
 chronospherejobs
 claim-co
@@ -10976,7 +10999,6 @@ hydra
 hyperliminal
 hyperspell
 iacollaborative
-impossible-foods
 inceptive
 indent
 infracost
@@ -11106,6 +11128,7 @@ miashare
 miga
 migaku
 mind-company
+mindvalley
 miri
 mitiga-solutions
 mnemonic
@@ -11137,7 +11160,6 @@ nautical-commerce
 nava-benefits
 navattic
 nectar-social
-neotaste
 nessolabs
 newfront
 newschoolfoods
@@ -11252,7 +11274,6 @@ projectgrowth
 proofofplay
 proofs
 propagate
-propelus
 prorata
 protectai
 protochain
@@ -11266,6 +11287,7 @@ qih-group
 qualified
 quant-aq
 quantstamp
+quotewell
 qventus
 qwilr
 rabbet
@@ -11471,7 +11493,6 @@ tryprospect
 tryvital
 turnstile
 tuza
-twin-so
 two-dots
 tydo
 typescouts
@@ -11479,6 +11500,7 @@ tzafon
 udisc
 ulvetanna
 unit410
+upflow
 uplevel
 useful
 vacuumgroup
