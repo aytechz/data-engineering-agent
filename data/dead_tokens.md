@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7551)
+## greenhouse (7550)
 hingehealth
 maven
 spring
@@ -458,9 +458,8 @@ azenia
 aztec
 aztecgroup
 azumo
-b12
 babbel
-babelstreet
+babyzone
 backlight
 baincapitalventures
 ballotready
@@ -7554,7 +7553,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2983)
+## lever (2988)
 netflix
 shopify
 github
@@ -8031,6 +8030,7 @@ buyboxexperts
 bvaccel
 c16bio
 call9
+callan
 callistomedia
 calm
 calstart
@@ -8086,7 +8086,6 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8247,6 +8246,7 @@ crunchbase
 crusoeenergy
 cruxinformatics
 crypto-innovation
+crytek
 csaassociates
 culdesac
 cullinanoncology
@@ -8322,7 +8322,6 @@ digimarc
 digitalmass
 digitalremedy
 digitalturbine
-dijital-team-pty-ltd
 dimo
 diool
 dioxycle
@@ -8660,7 +8659,6 @@ gorillalogic
 goshippo
 gotit
 gotogroup
-gouconnect
 gouspack
 govini
 gowanco
@@ -9492,6 +9490,7 @@ passportshipping
 pathrise
 patientcolife
 patsnap
+pattern
 pavementcoffee
 pax8
 payabli
@@ -9760,7 +9759,6 @@ resilientco
 resonanceglobal
 respawn
 respondent
-restaurant365
 restream
 resultadosdigitais
 retailmenot
@@ -9837,7 +9835,6 @@ runningtide
 rupa
 rushdownstudio
 rw1
-rws
 rxsavingssolutions-2
 ryzlabs
 saagie
@@ -9908,8 +9905,10 @@ sensible
 sensortower
 sentibio
 seoulrobotics
+sep
 septerna
 seqera
+serv-u-success
 sesame
 sevenbridges
 sewerai
@@ -10088,6 +10087,7 @@ supportninja
 surfshark
 sustain-cert
 swaniti
+swapcard
 swappie
 sweedpos
 swiftlysystems
@@ -10276,6 +10276,7 @@ treecard
 trela
 trella
 trengobv
+tribe-payments
 trilogyfederal
 trio
 trip-ninja
@@ -10371,6 +10372,7 @@ vedadata
 veefriends
 veho
 veir
+veonhq
 verafin
 vergesense
 vericred
@@ -10458,6 +10460,7 @@ wepay
 wesalute
 whereby
 whoop
+wilburlabs
 wildlight
 windowsbyrba
 windsormanagement
@@ -10482,6 +10485,7 @@ workos
 workramp
 woven-planet
 wristcheck
+wyetechllc
 wyld
 wyze
 x1creditcard
