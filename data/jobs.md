@@ -1,6 +1,6 @@
 # Data Engineering Jobs Feed
 
-_Last updated: 2026-12-06 17:08 UTC_
+_Last updated: 2026-12-06 23:21 UTC_
 
 Showing the 183 most recently discovered matching jobs.
 

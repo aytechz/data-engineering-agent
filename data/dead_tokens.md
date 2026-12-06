@@ -458,8 +458,8 @@ azenia
 aztec
 aztecgroup
 azumo
+b2c2
 babbel
-babyzone
 backlight
 baincapitalventures
 ballotready
@@ -7553,7 +7553,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2988)
+## lever (2981)
 netflix
 shopify
 github
@@ -8030,7 +8030,6 @@ buyboxexperts
 bvaccel
 c16bio
 call9
-callan
 callistomedia
 calm
 calstart
@@ -8246,7 +8245,6 @@ crunchbase
 crusoeenergy
 cruxinformatics
 crypto-innovation
-crytek
 csaassociates
 culdesac
 cullinanoncology
@@ -9490,7 +9488,6 @@ passportshipping
 pathrise
 patientcolife
 patsnap
-pattern
 pavementcoffee
 pax8
 payabli
@@ -9905,10 +9902,8 @@ sensible
 sensortower
 sentibio
 seoulrobotics
-sep
 septerna
 seqera
-serv-u-success
 sesame
 sevenbridges
 sewerai
@@ -10087,7 +10082,6 @@ supportninja
 surfshark
 sustain-cert
 swaniti
-swapcard
 swappie
 sweedpos
 swiftlysystems
@@ -10276,7 +10270,6 @@ treecard
 trela
 trella
 trengobv
-tribe-payments
 trilogyfederal
 trio
 trip-ninja
@@ -10289,6 +10282,7 @@ trueaccord
 truenorth
 truepill
 truevault
+truezerotech
 trunkio
 truora
 trussworks
@@ -10372,7 +10366,7 @@ vedadata
 veefriends
 veho
 veir
-veonhq
+venusaero
 verafin
 vergesense
 vericred
@@ -10460,7 +10454,6 @@ wepay
 wesalute
 whereby
 whoop
-wilburlabs
 wildlight
 windowsbyrba
 windsormanagement
@@ -10470,6 +10463,7 @@ wish
 wishpond
 wisk
 wisprai
+wisr
 with-foundation
 withclutch
 withdouble
@@ -10485,7 +10479,6 @@ workos
 workramp
 woven-planet
 wristcheck
-wyetechllc
 wyld
 wyze
 x1creditcard
