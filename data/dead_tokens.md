@@ -450,28 +450,28 @@ axiomquant
 axioshq1
 axisapp
 axissecurity
-aypapower
 ayun
 azenia
-azragamesoa
 aztec
 aztecgroup
 azumo
-azuritypharmaceuticals
-azuritypharmaceuticalsindia
 babbel
 babylist
 babyzone
+backblaze
 backlight
 baincapitalventures
 ballotready
 balto
 bam
+bamboohr17
 bancopan
+bandwidth
 banyaninfrastructure
 banyansecurity
 banyansoftware
 banyucarbon
+banza
 barbaricum
 bardelentertainment
 barinthusbiotherapeutics
@@ -7552,7 +7552,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2980)
+## lever (2989)
 netflix
 shopify
 github
@@ -7840,7 +7840,6 @@ avante
 avantstay
 avela
 avero
-avioconsulting
 avivesolutions
 avratalent
 avtex
@@ -7905,6 +7904,7 @@ beyond-creative
 beyondmeat
 beyondpricing
 bfp
+bfsaul
 biconomy
 bigfootbiomedical
 biggergames
@@ -7945,6 +7945,7 @@ blox-route
 blueboard
 bluecore
 bluedot
+blueengine
 bluejlegal
 bluelabs
 blueoceanai
@@ -8036,6 +8037,7 @@ calven
 camber
 cambly
 campspot
+canarytechnologies
 canimmunize
 canopyservicing
 canva
@@ -8103,6 +8105,7 @@ chooosejobs
 choose
 chronicled-2
 chyronhego
+cimgroup
 cinchy
 ciphertrace
 circleco
@@ -8121,6 +8124,7 @@ clasp
 class
 class101
 clearbit
+clearedge
 clearer
 clerky
 clevertap
@@ -8237,6 +8241,7 @@ crewapp
 crewbloom
 crickethealth
 criticaltilt
+crossfit
 crossing-minds
 crossvale
 cruise
@@ -8962,6 +8967,7 @@ kingfishgroup
 kinnek
 kinsa
 kitcheck
+kitmanlabs
 kitopi
 kivaai
 kiwico
@@ -9142,6 +9148,7 @@ madrigalpharma
 magic
 magicgames
 magnitudesoftware
+magnopus
 mahanatherapeutics
 mainstreet
 mainstreetwork
@@ -9208,6 +9215,7 @@ mentormate
 meridianlink
 merit
 merkle
+merlinlabs
 meroxa
 meshcapade
 messari
@@ -9847,7 +9855,6 @@ saleor
 salesmsg
 saleswhale
 salo-sciences
-salvohealth
 samacare
 sambatv
 sanctuary
@@ -9865,6 +9872,7 @@ scale3c
 scaleai
 scalebio
 scalemicrogridsolutions
+scality
 scanifly
 scanlinevfx
 schibsted
@@ -10382,6 +10390,7 @@ vesta-tech
 vestahousing
 vetcove
 veteransadvantage
+vevo
 vevo-ai
 vhslab
 vhx
@@ -11013,6 +11022,7 @@ k2space
 k42
 kalder
 kalos
+katana
 keel
 keep
 keeper
@@ -11326,7 +11336,6 @@ same
 sana-roles
 sauron
 savvyinsurance-trellis
-scholarly
 schoolhouse-world
 scicommedia
 scratchpad
