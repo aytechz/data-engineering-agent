@@ -179,6 +179,7 @@ adonis
 adp
 adpractitionersllc
 adroll
+advocatesforchildrenofnewyork
 aef
 aequitabioworks
 aerodome
@@ -454,9 +455,8 @@ azenia
 aztec
 aztecgroup
 azumo
-azuritypharmaceuticalsindia
-b2c2
 babbel
+babyzone
 backlight
 baincapitalventures
 ballotready
@@ -7550,7 +7550,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2982)
+## lever (2979)
 netflix
 spotify
 shopify
@@ -7923,7 +7923,6 @@ bitquilltech
 bitrise
 bitwiseinvestments
 bixal
-bizlibrary
 black-white-zebra
 blackcloak
 blackcrow
@@ -8395,7 +8394,6 @@ elliveproductions
 elodiegames
 elvah
 emeraldtherapeutics
-emersoncollective
 emersonhc
 emesent
 emitwise
@@ -9285,6 +9283,7 @@ munichelectrification
 myassurehealth
 mycelium
 myodetox
+myollie
 myplacehealth
 mytraffic
 myvest
@@ -9958,7 +9957,6 @@ slab
 slang
 sleuth
 smarking
-smart-working-solutions
 smartadserver
 smartbugoperatingllc
 smartcar
@@ -10153,6 +10151,7 @@ tenderly
 tendermint
 tensorwave
 tenstorrent
+teramind
 terazo
 terminus
 termius
@@ -10417,7 +10416,6 @@ volume-finance
 voodoo
 voro
 voterformationproject
-voterparticipation
 vowel
 voxel
 voxy
@@ -10427,7 +10425,6 @@ vts
 vvt
 wahi
 waitrapp
-waitwhat
 walnut
 walser
 wandb
@@ -10534,7 +10531,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1028)
+## ashby (1030)
 mercury
 together
 replicate
@@ -10790,6 +10787,7 @@ dclimate
 dedale
 deductive
 deel
+deepnote
 deeptune
 deepwalk
 definelycareers
@@ -10924,7 +10922,6 @@ getpluto
 getshogun
 gitpod
 gitstart
-gladia
 glyphic
 goanagram
 gohenry
@@ -11045,6 +11042,7 @@ layern
 leapsome
 legend-xyz
 lempire
+lendable
 liblab
 lilt
 limble
@@ -11179,7 +11177,6 @@ open-ledger
 openevidence
 opengovsg
 openhands
-openhomefoundation
 openphilanthropy
 openstore
 operator
@@ -11200,6 +11197,7 @@ pacificfusion
 pageport
 pahdo
 parable
+parabola-io
 paradigm-ai
 parafin
 parallel-biosystems
@@ -11350,6 +11348,7 @@ sensorita
 seriesai
 servicebell
 shadow
+shapes
 shuttlelabs
 sidebar
 signalwire
@@ -11374,6 +11373,7 @@ source-health
 sourgum
 soxton
 spacecurve
+spaice-tech
 spearbit
 spexi
 spherical
@@ -11484,7 +11484,6 @@ tzafon
 udisc
 ulvetanna
 unit410
-upflow
 uplevel
 useful
 vacuumgroup
