@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7549)
+## greenhouse (7547)
 hingehealth
 maven
 spring
@@ -218,7 +218,6 @@ akriveiatherapeutics
 alby
 alchemy
 alcority
-alethea
 alexispointe
 align
 alignerr
@@ -455,10 +454,9 @@ azenia
 aztec
 aztecgroup
 azumo
+azuritypharmaceuticalsindia
+b2c2
 babbel
-babylist
-babyzone
-backblaze
 backlight
 baincapitalventures
 ballotready
@@ -7552,8 +7550,9 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2989)
+## lever (2982)
 netflix
+spotify
 shopify
 github
 quora
@@ -7904,7 +7903,6 @@ beyond-creative
 beyondmeat
 beyondpricing
 bfp
-bfsaul
 biconomy
 bigfootbiomedical
 biggergames
@@ -7945,7 +7943,6 @@ blox-route
 blueboard
 bluecore
 bluedot
-blueengine
 bluejlegal
 bluelabs
 blueoceanai
@@ -8037,7 +8034,6 @@ calven
 camber
 cambly
 campspot
-canarytechnologies
 canimmunize
 canopyservicing
 canva
@@ -8105,7 +8101,6 @@ chooosejobs
 choose
 chronicled-2
 chyronhego
-cimgroup
 cinchy
 ciphertrace
 circleco
@@ -8124,7 +8119,6 @@ clasp
 class
 class101
 clearbit
-clearedge
 clearer
 clerky
 clevertap
@@ -8241,7 +8235,6 @@ crewapp
 crewbloom
 crickethealth
 criticaltilt
-crossfit
 crossing-minds
 crossvale
 cruise
@@ -8250,7 +8243,6 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
-culdesac
 cullinanoncology
 culturetrip
 curbio
@@ -8962,7 +8954,6 @@ kickoff
 kickstart-ent
 kickstarter
 kiddom
-kimiatherapeutics
 kingfishgroup
 kinnek
 kinsa
@@ -10543,7 +10534,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1023)
+## ashby (1028)
 mercury
 together
 replicate
@@ -10577,6 +10568,7 @@ zettabyte-space
 18c78c4427514cebaa7039bbf8a8c249
 abe
 ace-1-media
+aclima
 adaptive-ml
 admiral
 agora
@@ -10635,6 +10627,7 @@ avenue
 awlstrategies
 axiom
 axionray
+axle-mobility
 axlora
 babylonchain
 babylonlabs
@@ -10701,6 +10694,7 @@ casap
 casdin-capital
 cased
 cassidy
+catchafire
 catena-labs
 catio
 census
@@ -10964,6 +10958,7 @@ hartbeat
 hashboard
 healnow
 health-universe
+healthmatch
 helika
 her
 herojourneyclub
@@ -10972,6 +10967,7 @@ hiive
 himsandhers
 hint
 hivesmart-consulting
+hockeystack
 homemade
 hoplynk
 horizon
