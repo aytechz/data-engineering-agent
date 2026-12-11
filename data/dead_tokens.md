@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7550)
+## greenhouse (7551)
 hingehealth
 maven
 spring
@@ -76,6 +76,7 @@ alloycampus
 capitalrx
 digs
 doubleverify
+drivewealth
 glossgenius
 klaviyocampus
 rdccareers
@@ -451,28 +452,28 @@ axiomquant
 axioshq1
 axisapp
 axissecurity
-aypapower
 ayun
 azenia
 aztec
 aztecgroup
 azumo
-azuritypharmaceuticals
-azuritypharmaceuticalsindia
 b2c2
 babbel
+babelstreet
+babyzone
+backblaze
 backlight
 baincapitalventures
 ballotready
 balto
 bam
 bamboohr17
+bancopan
 bandwidth
 banyaninfrastructure
 banyansecurity
 banyansoftware
 banyucarbon
-banza
 barbaricum
 bardelentertainment
 barinthusbiotherapeutics
@@ -7553,7 +7554,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2982)
+## lever (2987)
 netflix
 spotify
 shopify
@@ -7774,6 +7775,7 @@ appliedminds
 applike
 applovin
 applyboard
+appnation
 appsilon
 apptegy
 apptimize
@@ -7797,6 +7799,7 @@ ark-solutions-inc
 arkbiotech
 arpa
 arrive
+arrivelogistics
 artblocks
 artificial
 asap
@@ -7896,6 +7899,7 @@ belong
 belonghome
 benchsci
 benlabs
+bentoboxent
 bespokepost
 bestegg
 beta
@@ -7927,6 +7931,7 @@ bitquilltech
 bitrise
 bitwiseinvestments
 bixal
+bizlibrary
 black-white-zebra
 blackcloak
 blackcrow
@@ -7941,6 +7946,7 @@ blockstack
 blockswap
 blocpower
 bloomcredit
+bloomon
 bloomthat
 blox-route
 blueboard
@@ -8085,6 +8091,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -9862,11 +9869,9 @@ sayari
 sayurbox
 scalablepress
 scalac
-scale3c
 scaleai
 scalebio
 scalemicrogridsolutions
-scality
 scanifly
 scanlinevfx
 schibsted
@@ -10235,6 +10240,7 @@ titanx
 titmouse
 tivix
 tlnt
+todaytixgroup
 token
 tokenmetrics
 tokenwin
@@ -10244,6 +10250,7 @@ tonal
 tonic
 tonsser
 topanga
+topazlabs
 tophat
 tophatter
 topl
@@ -10402,9 +10409,9 @@ vippetcare
 vir
 virtuous
 virtus
+visby
 visier
 visioncritical
-visotrust
 vistarmedia-2
 vital-software
 vitalbio
@@ -10531,13 +10538,12 @@ zoomer
 zoomprop
 zotecpartners
 zowie
-zoyi
 zumper
 zurigroup
 zuru
 zuva
 
-## ashby (1031)
+## ashby (1034)
 mercury
 together
 replicate
@@ -10557,6 +10563,7 @@ atomicsemi
 blackpoint
 commure-athelas
 confluent
+context
 hippocratic
 latitude
 lindy
@@ -10879,7 +10886,6 @@ fintool
 firetiger
 firstbase
 firstbaseio
-firstround
 five-ai
 flagshiprtl
 flankai
@@ -10935,6 +10941,7 @@ goldsky
 goodcover
 goodship
 gorilla
+gotphoto
 govworx
 gptzero
 gradia
@@ -11081,7 +11088,6 @@ maihem
 mainshares
 maisa
 mako
-mangomint
 manufactured
 manusai
 maple
@@ -11261,6 +11267,7 @@ probably-good
 prodigy-education
 product-updates
 projectgrowth
+prokeep
 proofofplay
 proofs
 propagate
@@ -11302,6 +11309,7 @@ remi
 renderfoundation
 replicated
 reprise
+reservoir
 resolvepay
 resourcely
 retain
@@ -11380,7 +11388,7 @@ source-health
 sourgum
 soxton
 spacecurve
-spaice-tech
+spare
 spearbit
 spexi
 spherical
@@ -11491,6 +11499,7 @@ tzafon
 udisc
 ulvetanna
 unit410
+unto-labs
 uplevel
 useful
 vacuumgroup
