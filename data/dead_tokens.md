@@ -458,8 +458,8 @@ azenia
 aztec
 aztecgroup
 azumo
-azuritypharmaceuticals
 babbel
+backblaze
 backlight
 baincapitalventures
 ballotready
@@ -7553,7 +7553,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2992)
+## lever (2987)
 netflix
 spotify
 shopify
@@ -7600,7 +7600,6 @@ anysignal
 aofl
 shieldai
 teleo
-weride
 10up-2
 174powerglobal
 1776
@@ -7686,7 +7685,6 @@ airshipsyndicate
 airwallex
 aisafety
 aiwyn
-ajax
 akabrands
 akashnetwork
 akitasoftware
@@ -8072,7 +8070,6 @@ cartography
 casa
 casdincapital
 casetext
-caseware
 cashrewards
 catalist
 catalyze
@@ -8845,7 +8842,6 @@ inflow
 influur
 infogrid
 infogridlinks
-infraservices
 infrastructureandcapitalprojects
 infrastructureontario
 infstones
@@ -8884,7 +8880,6 @@ invisible-ai
 invokestaffing
 inworld
 iobeya
-ion
 ionic
 ionicpartners
 iovlabs
@@ -10547,7 +10542,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1033)
+## ashby (1032)
 mercury
 together
 replicate
@@ -11112,7 +11107,6 @@ medscout
 medsender
 meetpace
 mem
-mem0
 membrane
 mentis
 meridian
