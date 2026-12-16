@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7810)
 hingehealth
 maven
 spring
@@ -216,12 +216,13 @@ airworks
 aiserajobs
 aisquared
 aiven36
-ajboggs
 akayshaenergy
-akerotherapeutics
 akoya
 akriveiatherapeutics
 akunacapital
+alabamatitleloansinc
+alaika
+alayacare
 alby
 alchemy
 alcority
@@ -7812,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2994)
+## lever (3004)
 netflix
 spotify
 shopify
@@ -7857,6 +7858,7 @@ upstart
 nuro2
 anysignal
 aofl
+eqbank
 shieldai
 teleo
 zushealth
@@ -7983,6 +7985,7 @@ amiri
 amobee
 amplitude
 ams-corp
+amtengineering
 amused-group
 amyris
 anagram
@@ -8080,6 +8083,7 @@ atlan
 atlassian
 atmosphere
 atob
+atomcomputing
 atomic
 atomicmachines
 atonarp
@@ -8138,6 +8142,7 @@ barefootproximity
 barkleyus
 barley
 barrel
+base-flowa
 batterymetals
 battlecreekchurch
 bayzat
@@ -8151,6 +8156,7 @@ beam-impact
 beamy
 beanstalkagtech
 beautyhaul
+beaverprocess
 bebop
 bedrockocean
 beemenergy
@@ -8268,6 +8274,7 @@ brightwheel
 brimstone
 brimstoneenergy
 brinc
+britecore
 broadwaytechnology
 brotherhoodcrusade
 bssp
@@ -8324,6 +8331,7 @@ caremessage
 careology
 carestino
 cargo-2
+cargo-partner
 carismatherapeutics
 carma
 cart
@@ -8331,6 +8339,7 @@ carta
 cartodb
 cartography
 casa
+cascade-climate
 casdincapital
 casetext
 cashrewards
@@ -8515,6 +8524,7 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
+cscgeneration-2
 culturetrip
 curbio
 curefit
@@ -9203,7 +9213,6 @@ kandji
 kaporcapital
 kapwing
 karat
-kasada
 kasheesh
 kava
 kavalabs
@@ -9589,7 +9598,6 @@ nevados
 newculturefood
 newfrontinsurance
 newton-school
-newzealandtradeandenterprise
 nex
 nexient
 nexigendigital
@@ -9662,6 +9670,7 @@ ochre-bio
 ockam
 ocrolus
 octane
+octoenergy
 octoml
 octopus
 oda
@@ -9877,6 +9886,7 @@ primary-2
 primarybio
 primaryvc
 primechiefofstaff
+primee
 primemoverslab
 princesspolly
 printavo
@@ -10761,6 +10771,7 @@ xfers
 xilis
 xmodesocial
 xometry
+xsolla
 xxartists
 yardzen
 yassir
@@ -10808,7 +10819,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1042)
+## ashby (1043)
 mercury
 together
 replicate
@@ -11417,6 +11428,7 @@ multivmlabs
 museapp
 myedspacecareers
 n43-studio
+nabucasa
 naptha
 natcast
 nationgraph

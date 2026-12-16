@@ -1,5 +1,4 @@
-### 2 new matching jobs · 2026-12-16 01:10 UTC
+### 1 new matching jobs · 2026-12-16 12:23 UTC
 
-#### From greenhouse (2)
-- **[Senior Data Engineer- Product Engineering](https://www.avepoint.com/careers/job-detail?gh_jid=8477786)** at **AvePoint** — New York, NY, USA 🏥 · `pyspark, spark, azure, python, sql` · _greenhouse_
-- **[Data Engineer, Contract](https://job-boards.greenhouse.io/66degrees/jobs/6293314004)** at **66degrees** — United States · `dbt, airflow, gcp, python, sql` · _greenhouse_
+#### From ashby (1)
+- **[Senior Data Engineer](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851)** at **trust-wallet** — Remote - Global · `databricks, spark, dbt, kafka, aws, gcp` · _ashby_
