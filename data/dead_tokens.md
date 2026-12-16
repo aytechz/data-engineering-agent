@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7811)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -82,7 +82,6 @@ rdccareers
 transcarent
 trumid
 visiersolutionsinc
-workstream
 0x
 100x
 1047games
@@ -217,13 +216,12 @@ airworks
 aiserajobs
 aisquared
 aiven36
+ajboggs
 akayshaenergy
+akerotherapeutics
 akoya
 akriveiatherapeutics
-alabamatitleloansinc
-alaika
-alamarbiosciences
-alayacare
+akunacapital
 alby
 alchemy
 alcority
@@ -7814,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2996)
+## lever (2994)
 netflix
 spotify
 shopify
@@ -7916,6 +7914,7 @@ adeptailabs
 adtech
 adthena
 advancednavigation
+adventus
 adverum
 aechelon
 aeler
@@ -8067,6 +8066,7 @@ asap
 ascoeq
 asfar
 asimov
+askfavor
 aspiration-2
 assurance
 astera
@@ -8383,6 +8383,7 @@ cision
 citadelsecurityusa
 citcon
 citrineinformatics
+civitech
 civitta
 ciwebgroup
 clabs
@@ -8514,7 +8515,6 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
-cullinanoncology
 culturetrip
 curbio
 curefit
@@ -8640,7 +8640,6 @@ earlybird
 earthspecies
 eastwall
 easyagile
-easypost-2
 eaze
 ebury
 ecocart
@@ -9080,7 +9079,6 @@ ideayabio
 if7
 igmbio
 ignite
-illumination
 illumix
 imbue
 imperfectfoods
@@ -9944,7 +9942,6 @@ quidel
 quilt
 quince
 quincus
-quincyinst
 quitgenius
 quizizz
 quizlet-2
@@ -10463,7 +10460,6 @@ themuse
 thenotcompany
 thentwrk
 thenudge
-theodo
 theorem
 theoremonellc
 thepillclub
@@ -10526,6 +10522,7 @@ topl
 toplinepro
 torch
 toruslabs
+totalexpert
 traackr
 traba
 trace3
@@ -10708,7 +10705,6 @@ walnut
 walser
 wandb
 warblerlabs
-waremalcomb
 wasabi
 washburn
 washmen
@@ -10812,7 +10808,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1039)
+## ashby (1042)
 mercury
 together
 replicate
@@ -10957,7 +10953,6 @@ breadboard
 bridge
 brightmeds
 browserbase
-builder-prime
 buildwithfern
 buoyant
 c-side
@@ -11046,7 +11041,6 @@ course
 courtly
 coval
 covenal
-cow-dao
 craftdocs
 crete-professionals-alliance
 crispgrowth
@@ -11295,6 +11289,7 @@ joinforage
 joinkular
 jointangelo
 joist-ai
+joor
 judge-me
 juni
 k2space
@@ -11342,6 +11337,7 @@ lmarena
 localkitchens
 loft-labs
 lore
+lotushealth
 lowercarboncapital
 lucra-sports
 luma-ai
@@ -11480,6 +11476,7 @@ oxio
 ozone
 pace
 pacificfusion
+pactfi
 pageport
 pahdo
 parable
@@ -11802,6 +11799,7 @@ vital
 voicemod
 voker
 volka
+volley-automation
 volopay
 voomi-supply
 vouch
@@ -11842,6 +11840,7 @@ xelix
 xlabs
 xmtplabs
 xpreso
+yazio
 yellow3d
 yondercard
 youdotcom

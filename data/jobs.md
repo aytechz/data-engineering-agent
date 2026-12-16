@@ -1,14 +1,15 @@
 # Data Engineering Jobs Feed
 
-_Last updated: 2026-12-15 05:04 UTC_
+_Last updated: 2026-12-16 01:10 UTC_
 
-Showing the 170 most recently discovered matching jobs.
+Showing the 171 most recently discovered matching jobs.
 
 Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 
 ---
 
-- **[Software Engineer, Data Platform](https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2)** at **gridware** — San Francisco, CA · `kafka, python` · _lever_
+- **[Senior Data Engineer- Product Engineering](https://www.avepoint.com/careers/job-detail?gh_jid=8477786)** at **AvePoint** — New York, NY, USA 🏥 · `pyspark, spark, azure, python, sql` · _greenhouse_
+- **[Data Engineer, Contract](https://job-boards.greenhouse.io/66degrees/jobs/6293314004)** at **66degrees** — United States · `dbt, airflow, gcp, python, sql` · _greenhouse_
 - **[Senior Data Engineer II](https://oscarhealth.com/careers/jobs?gh_jid=8386377)** at **Oscar Health** — New York, New York, United States 🏥🤖 · `kafka, aws, python` · _greenhouse_
 - **[Staff Data Engineer](https://oscarhealth.com/careers/jobs?gh_jid=8386380)** at **Oscar Health** — New York, New York, United States 🏥🤖 · `kafka, aws, python` · _greenhouse_
 - **[Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002)** at **Databricks** — San Francisco, California 🏥🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
@@ -27,14 +28,13 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Senior Software Engineer, Data Engineering](https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002)** at **Chime Financial, Inc** — San Francisco, CA, USA · `spark, snowflake, airflow, aws, python, sql` · _greenhouse_
 - **[Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8447856)** at **Instacart** — Canada - Remote (ON, AB, BC, or NS Only) 🤖 · `databricks, spark, snowflake, dbt, airflow, kafka` · _greenhouse_
 - **[Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8444149)** at **Instacart** — United States - Remote 🤖 · `databricks, spark, snowflake, dbt, airflow, kafka` · _greenhouse_
-- **[Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372848)** at **Instacart** — Canada - Remote (ON, AB, BC, or NS Only) 🤖 · `databricks, spark, snowflake, dbt, airflow, python` · _greenhouse_
 - **[Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372846)** at **Instacart** — United States - Remote 🤖 · `databricks, spark, snowflake, dbt, airflow, python` · _greenhouse_
+- **[Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372848)** at **Instacart** — Canada - Remote (ON, AB, BC, or NS Only) 🤖 · `databricks, spark, snowflake, dbt, airflow, python` · _greenhouse_
 - **[Staff Software Engineer, Product Data Platform](https://www.brex.com/careers/8430182002?gh_jid=8430182002)** at **Brex** — San Francisco, California, United States 🤖 · `kafka` · _greenhouse_
 - **[Staff Software Engineer, Product Data Platform](https://www.brex.com/careers/8430197002?gh_jid=8430197002)** at **Brex** — Seattle, Washington, United States 🤖 · `kafka` · _greenhouse_
 - **[Senior Software Engineer, Data Platform](https://job-boards.greenhouse.io/mercury/jobs/6275936004)** at **Mercury** — San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · `snowflake, aws, python, sql` · _greenhouse_
 - **[Senior Market Data Engineer](https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833)** at **Coinbase** — Remote - USA 🏥 · _greenhouse_
 - **[Senior Software Engineer, Data Engineering Platform](https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199)** at **Coinbase** — Remote - USA 🏥🤖 · `databricks, snowflake, airflow, python, sql` · _greenhouse_
-- **[Senior Software Engineer - Data Platform](https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213)** at **Coinbase** — Remote - India 🏥🤖 · `spark, airflow, kafka, python, sql` · _greenhouse_
 - **[Staff Data Engineer, Market Data](https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836)** at **Coinbase** — Remote - USA 🏥 · _greenhouse_
 - **[Staff Software Engineer, Data Platform](https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697)** at **Coinbase** — Remote - USA 🏥🤖 · `spark, airflow, kafka, python, sql` · _greenhouse_
 - **[Recruiting Analytics Data Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5424111008)** at **Anthropic** — San Francisco, CA | New York City, NY | Seattle, WA 🤖 · `dbt, python, sql` · _greenhouse_
@@ -52,8 +52,8 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Data Engineer - Platform Architecture](https://job-boards.eu.greenhouse.io/imc/jobs/5058661101)** at **IMC** — Chicago, United States 🤖 · `kafka, python, sql` · _greenhouse_
 - **[Staff Data Engineer](https://job-boards.greenhouse.io/palmettocleantech/jobs/5464732008)** at **Palmetto Clean Technology** — Remote - United States · `snowflake, dbt, airflow, aws, gcp, azure` · _greenhouse_
 - **[Data Engineer](https://job-boards.greenhouse.io/podium81/jobs/8439924)** at **Podium** — Lehi, Utah, Open to Remote 🤖 · `snowflake, dbt, kafka, aws, gcp, azure` · _greenhouse_
-- **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5267570007)** at **Scout Motors** — Remote 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
 - **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5292680007)** at **Scout Motors** — United States 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
+- **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5267570007)** at **Scout Motors** — Remote 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
 - **[Data Engineer, Marketing](https://boards.greenhouse.io/spacex/jobs/8946048002?gh_jid=8946048002)** at **SpaceX** — San Francisco, CA 🏥 · `python, sql` · _greenhouse_
 - **[Data Infrastructure Operations Specialist II (Starlink)](https://boards.greenhouse.io/spacex/jobs/8944752002?gh_jid=8944752002)** at **SpaceX** — Palo Alto, CA 🏥 · _greenhouse_
 - **[Human Data Engineer](https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002)** at **SpaceX** — Palo Alto, CA 🏥🤖 · `python, sql` · _greenhouse_
@@ -89,11 +89,12 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Sr./Staff Data Engineer](https://jobs.lever.co/fireworkhq/fc83602f-ef15-4ea6-bcfe-f3e928efc243)** at **fireworkhq** — San Mateo, California · _lever_
 - **[SDET, Data Platform](https://jobs.lever.co/floqast/84e82d03-4391-43e3-a800-fa2a87e74d70)** at **floqast** — San Jose, California · _lever_
 - **[Senior Data Engineer](https://jobs.lever.co/floqast/d9abbae1-022d-4b08-aa83-b13f54b1e143)** at **floqast** — San Jose, California · `spark, dbt, aws` · _lever_
+- **[Software Engineer, Data Platform](https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2)** at **gridware** — San Francisco, CA · `kafka, python` · _lever_
 - **[Lead Data Engineer (H/F)](https://jobs.lever.co/ippon/075f6b65-69f6-4389-80c8-00ef5ee35c2f)** at **ippon** — Location not specified · `spark, aws, gcp, azure, python` · _lever_
 - **[Lead Data Engineer (H/F)](https://jobs.lever.co/ippon/08c21aca-df5f-4e5f-a7b6-5cbac45e03d0)** at **ippon** — Location not specified · `databricks, spark, snowflake, kafka, aws, gcp` · _lever_
 - **[Lead Data Engineer Lille (F/H)](https://jobs.lever.co/ippon/2b2bce12-8344-4852-8cef-a13794836479)** at **ippon** — Location not specified · `spark, kafka, aws, gcp, azure, python` · _lever_
 - **[Staff Data Engineer , India](https://jobs.lever.co/jumpcloud/60f9796e-9f63-416e-8c7b-8e16cd2ee3dc)** at **jumpcloud** — Bangalore, India - Remote 🤖 · _lever_
-- **[#8 Data Engineer Senior - Databricks - Latam](https://jobs.lever.co/muttdata/fc857e57-d162-455e-87fe-64c324c9708a)** at **muttdata** — Remote 🤖 · `databricks` · _lever_
+- **[#10 Data Engineer Senior - Databricks - Latam](https://jobs.lever.co/muttdata/fc857e57-d162-455e-87fe-64c324c9708a)** at **muttdata** — Remote 🤖 · `databricks` · _lever_
 - **[Data Engineer (AWS & Amazon Redshift)](https://jobs.lever.co/oowlish/c6440202-ead4-4d3b-bd98-295a6225d74c)** at **oowlish** — Dallas, Texas, United States 🏥 · `aws, python, sql` · _lever_
 - **[Senior DBA /  Data Modeler / Data Engineer](https://jobs.lever.co/pingwind/466a12e5-5f78-4e66-ba56-b03a3a00b357)** at **pingwind** — Remote 🏥 · _lever_
 - **[Data Engineer (SE / Sr SE)](https://jobs.lever.co/plus-2/cd1e5dca-104e-4429-af74-ee6da17596cb)** at **plus-2** — Santa Clara, CA 🤖 · `python` · _lever_
