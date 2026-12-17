@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7808)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -73,6 +73,7 @@ appliedintuition
 cruise
 zoox
 alloycampus
+axiomaticai
 capitalrx
 doubleverify
 drivewealth
@@ -217,7 +218,7 @@ aiven36
 akayshaenergy
 akoya
 akriveiatherapeutics
-alabamatitleloansinc
+akuity
 alaika
 alamarbiosciences
 alayacare
@@ -7811,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2999)
+## lever (3023)
 netflix
 spotify
 shopify
@@ -7856,8 +7857,13 @@ upstart
 nuro2
 anysignal
 aofl
+lexeotx
+make-rain
+multiplylabs
+robust-ai
 shieldai
 teleo
+tri
 zushealth
 10up-2
 174powerglobal
@@ -7867,6 +7873,7 @@ zushealth
 1inch
 1password
 21
+21hhs
 2a
 2brains
 3box
@@ -7880,6 +7887,7 @@ zushealth
 500
 522productions
 54collective
+5amventures
 5wpr
 5xdata
 7geese
@@ -7918,6 +7926,7 @@ adverum
 aechelon
 aeler
 aerialapplications
+aethoshotels
 afarmedia
 affinity
 affirm
@@ -7942,6 +7951,7 @@ airhouse
 airprotein
 airship
 airshipsyndicate
+airtm
 airwallex
 aisafety
 aiwyn
@@ -7959,17 +7969,21 @@ algotive
 alice
 alictus
 alida
+alifsemi
 alignable
 alkymi
 allata
 alliance
 allinbits
 allstripes
+alltrails
 allworknow
 alpineimmunesciences
+alpinestars
 altoida
 altrio
 aluna
+alveotechnologies
 amaro
 amaze
 amberbio
@@ -7980,6 +7994,7 @@ ambrook
 amerisave
 amiri
 amobee
+ampd-energy
 amplitude
 ams-corp
 amused-group
@@ -7988,11 +8003,13 @@ anagram
 analog
 analogfolk
 analuisa
+anavationllc
 ancestry
-andersencorp
+anchorage
 anduril
 angaza
 angel
+angellist
 anglehealth
 animaapp
 animaker
@@ -8048,6 +8065,7 @@ arbol
 arbor
 arborenergy
 arcade
+arcadia
 arcadiascience
 arceoanalytics
 archive
@@ -8080,6 +8098,7 @@ atlan
 atlassian
 atmosphere
 atob
+atomcomputing
 atomic
 atomicmachines
 atonarp
@@ -8097,6 +8116,7 @@ aurorainsight
 aurorasolar
 auth0
 autify
+automatiq
 automox
 autonomous
 autonomys
@@ -8132,7 +8152,6 @@ baller
 bambee
 bamtradingservices
 banglalink
-baoinc
 barbaricum
 barecremation
 barefootproximity
@@ -8173,7 +8192,6 @@ beyond-creative
 beyondmeat
 beyondpricing
 bfp
-bhg-inc
 biconomy
 bigfootbiomedical
 biggergames
@@ -8274,7 +8292,6 @@ brotherhoodcrusade
 bssp
 btc
 btse
-buckmason
 buildatmos
 buildgc
 buildkite
@@ -8335,6 +8352,7 @@ cartography
 casa
 casdincapital
 casetext
+caseware
 cashrewards
 catalist
 catalyze
@@ -8355,6 +8373,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8749,6 +8768,7 @@ federato
 feedmedia
 fellowshiplifeinc
 femalefounders-fund
+fevo
 ffws
 fiddlerlabs
 fightcamp
@@ -8910,6 +8930,7 @@ goconsensus
 goeverbright
 goforward
 gogolook
+gohighlevel
 gojek
 gokenamerica1
 goldcast
@@ -9272,6 +9293,7 @@ kumospace
 kungfu
 kwh-analytics
 kwx
+kyivstar
 kyruus
 kyruushealth
 kyte
@@ -9735,6 +9757,7 @@ oxio
 oxman
 oxylabs
 p-1ai
+p3vetpartners
 pachama
 pachyderm
 packmatic
@@ -10297,6 +10320,7 @@ stable
 stackadapt
 stackblitz
 stackedsp
+stackhawk
 stacksfoundation
 starburstdata
 stardog
@@ -10437,6 +10461,7 @@ termius
 terms
 terra
 terraformation
+terrascend
 terrascope
 tesorio
 tessian
@@ -10812,7 +10837,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1048)
+## ashby (1054)
 mercury
 together
 replicate
@@ -10859,6 +10884,7 @@ aizen
 alby
 aletiq
 allinbits
+alotten-inc
 alpaca
 alpha
 alpinex
@@ -10888,6 +10914,7 @@ artemisanalytics
 artemisxyz
 artifact
 ascend-io
+aspora
 astral
 athelas
 atlassecurity
@@ -11175,6 +11202,7 @@ focus-ai
 focused-energy
 fonzi-ai
 foodhealthco
+forto
 fortytwo
 fractional
 fractional-ai
@@ -11212,6 +11240,7 @@ goanagram
 gohenry
 goldsky
 goodcover
+goodlord
 goodship
 gorilla
 govworx
@@ -11227,6 +11256,7 @@ gretel
 greylock
 gridium
 groombuggy
+groundnews
 groundtruthlabs
 growtherapy
 growthtroops
@@ -11485,6 +11515,7 @@ pace
 pacificfusion
 pactfi
 pageport
+pagos
 pahdo
 parable
 parabola-io
