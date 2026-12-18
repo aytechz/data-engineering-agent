@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7811)
 hingehealth
 maven
 spring
@@ -208,6 +208,7 @@ aipalette
 airbase
 aircore
 airlifttechnologies
+airnorth
 airpacairlines
 airspeed
 airtime
@@ -216,11 +217,12 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akidolabs
 akoya
+akqa
 akriveiatherapeutics
-akunacapital
-alamarbiosciences
+akuity
+alabamatitleloansinc
+alaika
 alayacare
 alby
 alchemy
@@ -7812,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3010)
+## lever (2999)
 netflix
 spotify
 shopify
@@ -9155,7 +9157,6 @@ ironcladapp
 ironnetcybersecurity
 ironox
 isometrictechnologies
-ispace-inc
 issuu
 italic
 iterative
@@ -9231,7 +9232,6 @@ kiddom
 kingfishgroup
 kinnek
 kinsa
-kippsocal
 kitcheck
 kitmanlabs
 kitopi
@@ -9249,7 +9249,6 @@ knockcrm
 knotch
 knownwell
 knrtherapy
-kobie
 kochava
 koddi
 kodex
@@ -9264,11 +9263,9 @@ konviere
 koombea
 kooptechnologies
 koreaboo
-kotm
 kpmg-2
 kraken
 kraken123
-kruzeconsulting
 kubecost
 kubra
 kueski
@@ -9286,7 +9283,6 @@ labelbox
 lahaus
 lambdal
 lambdaschool
-laminarprojects
 laminiai
 landing
 laserhub-2
@@ -9446,11 +9442,9 @@ marlettefunding
 marq
 martinagency
 massschoolbuildings
-masterycharter
 mastreforestation
 mastrics
 masygroup
-matchgroup
 mathpresso
 matrixpartners
 mattermark
@@ -9522,7 +9516,6 @@ missionhh
 missionwired
 mistral
 mit
-miteksystems-2
 mittilabs
 mixtiles
 mobileintegration-group
@@ -9607,7 +9600,6 @@ nexient
 nexigendigital
 nexos
 next-decade
-next-health
 nextbigsound
 nextcaller
 nextdata
@@ -9618,7 +9610,6 @@ nftnow
 nftpay
 nfx
 niagenbioscience
-nibiru
 nielsen
 nightfall
 nilc
