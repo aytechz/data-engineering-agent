@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7811)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -208,7 +208,6 @@ aipalette
 airbase
 aircore
 airlifttechnologies
-airnorth
 airpacairlines
 airspeed
 airtime
@@ -218,11 +217,10 @@ aisquared
 aiven36
 akayshaenergy
 akoya
-akqa
 akriveiatherapeutics
-akuity
 alabamatitleloansinc
 alaika
+alamarbiosciences
 alayacare
 alby
 alchemy
@@ -7814,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2999)
+## lever (3004)
 netflix
 spotify
 shopify
@@ -7859,6 +7857,7 @@ upstart
 nuro2
 anysignal
 aofl
+go-cloudforce
 shieldai
 teleo
 zushealth
@@ -7867,7 +7866,6 @@ zushealth
 1776
 18c
 1910genetics
-1inch
 1password
 21
 2a
@@ -8106,6 +8104,7 @@ autonomys
 av
 ava
 avalabs
+avalanchestudios
 avante
 avantstay
 avela
@@ -8229,6 +8228,7 @@ boastai
 boats
 bodo
 bodyport
+bogaardgroup
 boldbusiness
 boltbio
 bombfell
@@ -8296,6 +8296,7 @@ butcherbox
 butterpayments
 button
 buyboxexperts
+bv
 bvaccel
 c16bio
 call9
@@ -8323,7 +8324,6 @@ cardless
 careaccessresearch
 careerstaffing
 caremessage
-careology
 carestino
 cargo-2
 carismatherapeutics
@@ -8355,6 +8355,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cfgi
 chain
 chainlink
 chamberofprogress
@@ -8922,6 +8923,7 @@ good-party
 goodeggs
 goodgamestudios
 goodrx
+gopuff
 gordian-bio
 gorgias
 gorillalogic
@@ -8987,6 +8989,7 @@ hatchcard
 haus
 hawkemedia
 hazelanalytics
+hcvt
 hdvi
 hdworks
 headhunters
@@ -10815,7 +10818,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1056)
+## ashby (1058)
 mercury
 together
 replicate
@@ -10860,6 +10863,7 @@ airplane
 aisle
 aizen
 alby
+alephalpha
 aletiq
 allinbits
 alotten-inc
@@ -11755,6 +11759,7 @@ thanksben
 that1detailer
 thesis
 thewfsgroup
+theydo
 thirstysprout
 thoughtful
 thresh-power
