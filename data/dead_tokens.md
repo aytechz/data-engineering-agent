@@ -73,7 +73,6 @@ appliedintuition
 cruise
 zoox
 alloycampus
-armada
 axiomaticai
 capitalrx
 doubleverify
@@ -182,6 +181,7 @@ adonis
 adp
 adpractitionersllc
 adroll
+advancedmd
 advocatesforchildrenofnewyork
 aef
 aequitabioworks
@@ -217,18 +217,18 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
+akko
 akoya
 akqa
 akriveiatherapeutics
-akuity
 akunacapital
 alabamatitleloansinc
 alamarbiosciences
-alayacare
 alby
 alchemy
 alcority
 alertmedia
+alethea
 alexispointe
 algolia
 align
@@ -8330,6 +8330,7 @@ cart
 carta
 cartodb
 cartography
+cartrawler
 casa
 casdincapital
 casetext
@@ -9343,7 +9344,6 @@ livefront
 livekindred
 livelike
 liveoakfiber
-livingcarbon
 livinghr
 loancrate
 loblawagency
@@ -10997,6 +10997,7 @@ chainlink-labs
 chainlinklabs
 chainopera
 chapter
+character
 characterbio
 charlie
 chattermill
@@ -11238,7 +11239,6 @@ gretel
 greylock
 gridium
 groombuggy
-groundnews
 groundtruthlabs
 growtherapy
 growthtroops
@@ -11361,6 +11361,7 @@ lowercarboncapital
 lucra-sports
 luma-ai
 luminoai
+luxor
 mach
 machinery-partner
 machinify
@@ -11717,7 +11718,6 @@ superhuman
 superorder
 superplane
 supertokens
-surgimate
 surreal
 suzy
 swans
