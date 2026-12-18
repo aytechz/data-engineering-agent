@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7810)
 hingehealth
 maven
 spring
@@ -73,6 +73,7 @@ appliedintuition
 cruise
 zoox
 alloycampus
+armada
 axiomaticai
 capitalrx
 doubleverify
@@ -217,18 +218,18 @@ aisquared
 aiven36
 akayshaenergy
 akoya
+akqa
 akriveiatherapeutics
+akuity
+akunacapital
 alabamatitleloansinc
-alaika
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
 alertmedia
-alethea
 alexispointe
-alfredbeneschco
 algolia
 align
 align46
@@ -7812,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3004)
+## lever (3001)
 netflix
 spotify
 shopify
@@ -7857,7 +7858,6 @@ upstart
 nuro2
 anysignal
 aofl
-go-cloudforce
 shieldai
 teleo
 zushealth
@@ -8228,7 +8228,6 @@ boastai
 boats
 bodo
 bodyport
-bogaardgroup
 boldbusiness
 boltbio
 bombfell
@@ -8296,7 +8295,6 @@ butcherbox
 butterpayments
 button
 buyboxexperts
-bv
 bvaccel
 c16bio
 call9
@@ -8355,7 +8353,6 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cfgi
 chain
 chainlink
 chamberofprogress
@@ -8923,7 +8920,6 @@ good-party
 goodeggs
 goodgamestudios
 goodrx
-gopuff
 gordian-bio
 gorgias
 gorillalogic
@@ -8989,7 +8985,6 @@ hatchcard
 haus
 hawkemedia
 hazelanalytics
-hcvt
 hdvi
 hdworks
 headhunters
@@ -10205,6 +10200,7 @@ showcaseidx
 sidebench
 sidequest
 siepe
+sietefoods-2
 sigfig-2
 sightviewsoftware
 signal
@@ -10529,6 +10525,7 @@ topanga
 topazlabs
 tophat
 tophatter
+topicalsrx
 topl
 toplinepro
 torch
@@ -10566,6 +10563,7 @@ triplewhale
 tripscout
 trolley
 trueaccord
+trueml
 truenorth
 truepill
 truevault
@@ -10818,7 +10816,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1058)
+## ashby (1056)
 mercury
 together
 replicate
@@ -10962,12 +10960,12 @@ bonfire
 boomandbucket
 boon
 boost
-botanictonics
 breadboard
 bridge
 brightmeds
 browserbase
 builder-prime
+buildout
 buildwithfern
 buoyant
 c-side
@@ -11213,7 +11211,6 @@ genesis-therapeutics
 genmo
 genomicsplc
 gensyn
-geoforce
 getpluto
 getshogun
 gitbook
@@ -11256,6 +11253,7 @@ hartbeat
 hashboard
 healnow
 health-universe
+healthaxis
 healthmatch
 helika
 her
@@ -11475,7 +11473,6 @@ ondeck-ai
 one-text
 onehealth
 onepay
-opal-os
 open-ledger
 openevidence
 opengovsg
@@ -11813,7 +11810,6 @@ veev
 veho
 ventuals
 vercept
-verdance
 vessev
 vibecode
 vidrush
