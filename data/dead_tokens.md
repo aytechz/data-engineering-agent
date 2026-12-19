@@ -167,7 +167,6 @@ adamosecurity
 adaptive3d
 adaptivewater
 adaugeohealthcare
-addatainitiative
 adelphigraduatecareers
 adelphiresearch
 adheretech
@@ -220,14 +219,15 @@ akayshaenergy
 akoya
 akriveiatherapeutics
 akuity
-akunacapital
 alabamatitleloansinc
 alaika
+alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
 alertmedia
+alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7813,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (2999)
+## lever (3000)
 netflix
 spotify
 shopify
@@ -10552,6 +10552,7 @@ treecard
 trela
 trella
 trengobv
+tribe-payments
 trilogyfederal
 trio
 trip-ninja
