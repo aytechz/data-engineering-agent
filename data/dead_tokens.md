@@ -217,19 +217,19 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akko
 akoya
-akqa
 akriveiatherapeutics
-akunacapital
 alabamatitleloansinc
+alaika
 alamarbiosciences
+alayacare
 alby
 alchemy
 alcority
 alertmedia
 alethea
 alexispointe
+alfredbeneschco
 algolia
 align
 align46
@@ -7813,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3001)
+## lever (3003)
 netflix
 spotify
 shopify
@@ -8330,7 +8330,6 @@ cart
 carta
 cartodb
 cartography
-cartrawler
 casa
 casdincapital
 casetext
@@ -8406,6 +8405,7 @@ cloaked-app
 cloud-academy
 cloudnc
 cloudwalk
+clovirtualfashion
 clozd
 clubassist
 clubhouse
@@ -8584,8 +8584,11 @@ devoted
 devsoftam
 dgraph
 diamondage3d
+diamondfoundry
 didi-global
+didomi
 digimarc
+digital-matter
 digitalmass
 digitalremedy
 digitalturbine
@@ -8918,7 +8921,6 @@ goldfinch
 golfscopeinc
 golucid
 good-party
-goodeggs
 goodgamestudios
 goodrx
 gordian-bio

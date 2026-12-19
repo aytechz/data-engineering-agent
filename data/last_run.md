@@ -1,7 +1,7 @@
-### 2 new matching jobs · 2026-12-18 22:47 UTC
+### 2 new matching jobs · 2026-12-19 02:09 UTC
 
-#### From greenhouse (1)
-- **[Senior Data Engineer - Managed Services](https://job-boards.greenhouse.io/3cloud/jobs/8933505002?gh_jid=8933505002)** at **3Cloud** — Remote - US 🤖 · `databricks, azure, sql` · _greenhouse_
+#### From ashby (1)
+- **[Software Engineer, Data Platform](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005)** at **benchling** — San Francisco, CA · _ashby_
 
 #### From lever (1)
-- **[Senior Data Platform Engineer II (Snowflake)](https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397)** at **aledade** — Remote, United States 🏥 · `databricks, snowflake` · _lever_
+- **[Senior Operational Safety Data Engineer](https://jobs.lever.co/zoox/cfa4b2c7-0364-48a8-9c00-afc7ded98daf)** at **zoox** — Foster City, CA · _lever_
