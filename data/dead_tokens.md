@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7810)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -218,9 +218,8 @@ aiven36
 akayshaenergy
 akoya
 akriveiatherapeutics
-akuity
+akunacapital
 alabamatitleloansinc
-alaika
 alamarbiosciences
 alayacare
 alby
@@ -7813,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3000)
+## lever (3001)
 netflix
 spotify
 shopify
@@ -10552,7 +10551,6 @@ treecard
 trela
 trella
 trengobv
-tribe-payments
 trilogyfederal
 trio
 trip-ninja
@@ -10623,6 +10621,7 @@ upmetrics
 upside
 upstox
 upwork
+usasurveyjob
 usecipher
 useinsider
 useloom
@@ -10768,6 +10767,7 @@ xfers
 xilis
 xmodesocial
 xometry
+xsolla
 xxartists
 yardzen
 yassir
