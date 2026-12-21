@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7807)
 hingehealth
 maven
 spring
@@ -220,8 +220,6 @@ akoya
 akriveiatherapeutics
 akuity
 alabamatitleloansinc
-alaika
-alayacare
 alby
 alchemy
 alcority
@@ -7812,7 +7810,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3004)
+## lever (3003)
 netflix
 spotify
 shopify
@@ -7902,6 +7900,7 @@ accurate
 acl
 aclaimant
 acpl
+acselhealth
 act
 ad2games
 ada
@@ -7945,6 +7944,7 @@ airshipsyndicate
 airwallex
 aisafety
 aiwyn
+ajax
 akabrands
 akashnetwork
 akitasoftware
@@ -8174,6 +8174,7 @@ beyondmeat
 beyondpricing
 bfp
 biconomy
+bigblue
 bigfootbiomedical
 biggergames
 bigtime
@@ -8568,7 +8569,6 @@ deliveryrelay
 deloitte
 delphix
 deltadental
-deltasands
 delv
 demiurgestudios
 density
@@ -8626,7 +8626,6 @@ dscout
 dten
 duffel
 duolingo
-dutch
 dwavesys
 dwolla
 dydx-ops
@@ -8692,7 +8691,6 @@ enlitic
 enso
 entangledtalent
 entanglelabs
-envato-2
 envedabio
 envisionemploymentsolutions
 enya
@@ -8717,7 +8715,6 @@ evergrow
 everlane
 everlaw
 everli
-everlywell
 evisort-2
 evocalize
 exa-labs
@@ -8882,7 +8879,6 @@ getjerry
 getjones
 getlago
 getmetronome
-getmidas
 getmulberry
 getmysa
 getpatch
@@ -9492,6 +9488,7 @@ metaprisebanking
 metatheory
 meteor
 metlife
+metopera
 mgac
 mheducation
 micromerchantsystems
