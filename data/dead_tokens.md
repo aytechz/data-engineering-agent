@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7807)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -206,6 +206,7 @@ aifleet
 aipalette
 airbase
 aircore
+airia
 airlifttechnologies
 airpacairlines
 airspeed
@@ -215,11 +216,12 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akko
 akoya
 akriveiatherapeutics
+akuity
 akunacapital
 alaika
+alayacare
 alby
 alchemy
 alcority
@@ -7810,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3002)
+## lever (3005)
 netflix
 spotify
 shopify
@@ -7855,6 +7857,8 @@ upstart
 nuro2
 anysignal
 aofl
+multiplylabs
+sfgiants
 shieldai
 teleo
 zushealth
@@ -7909,6 +7913,7 @@ adaptavist
 adcolony
 addx
 adeptailabs
+adidevelopments
 adtech
 adthena
 advancednavigation
@@ -10972,6 +10977,7 @@ caldera
 capimoney
 captions
 carecar
+cargado
 cargo-one
 caribou
 carnot-ai
@@ -11533,7 +11539,6 @@ planehr
 plaud-ai
 playai
 playht
-playpowerlabs
 playquell
 please
 plinth
