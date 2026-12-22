@@ -1,26 +1,23 @@
 # Data Engineering Jobs Feed
 
-_Last updated: 2026-12-21 18:57 UTC_
+_Last updated: 2026-12-22 01:24 UTC_
 
-Showing the 183 most recently discovered matching jobs.
+Showing the 167 most recently discovered matching jobs.
 
 Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 
 ---
 
-- **[Data Infrastructure Operations Specialist II (Starlink)](https://boards.greenhouse.io/spacex/jobs/8995309002?gh_jid=8995309002)** at **SpaceX** — Palo Alto, CA 🏥 · _greenhouse_
-- **[Lead Data Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004)** at **Zeta Global** — Remote - United States 🏥🤖 · `databricks, spark, snowflake, airflow, kafka, aws` · _greenhouse_
-- **[Lead Data Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6281759004)** at **Zeta Global** — San Francisco, CA 🏥🤖 · `databricks, spark, snowflake, airflow, kafka, aws` · _greenhouse_
-- **[Senior Data Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6281757004)** at **Zeta Global** — San Francisco, CA 🏥🤖 · `snowflake, airflow, aws, python, sql` · _greenhouse_
-- **[Senior Data Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004)** at **Zeta Global** — Remote - United States 🏥🤖 · `snowflake, airflow, aws, python, sql` · _greenhouse_
+- **[Senior Data Engineer T:0](https://jobs.ashbyhq.com/airwallex/6f609734-5bc9-4483-bc99-475e04a2656a)** at **airwallex** — US - San Francisco 🤖 · `databricks, dbt, airflow, kafka, python, sql` · _ashby_
 - **[Senior Data Engineer II](https://oscarhealth.com/careers/jobs?gh_jid=8386377)** at **Oscar Health** — New York, New York, United States 🏥🤖 · `kafka, aws, python` · _greenhouse_
 - **[Staff Data Engineer](https://oscarhealth.com/careers/jobs?gh_jid=8386380)** at **Oscar Health** — New York, New York, United States 🏥🤖 · `kafka, aws, python` · _greenhouse_
 - **[Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002)** at **Databricks** — Mountain View, California 🏥🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
 - **[Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002)** at **Databricks** — San Francisco, California 🏥🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
 - **[Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002)** at **Databricks** — United States · `databricks, spark, snowflake, kafka, aws, gcp` · _greenhouse_
-- **[Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002)** at **Databricks** — Mountain View, California 🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
 - **[Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002)** at **Databricks** — San Francisco, California 🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
+- **[Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002)** at **Databricks** — Mountain View, California 🤖 · `databricks, spark, aws, azure, sql` · _greenhouse_
 - **[Staff Software Engineer, Data Platform](https://job-boards.greenhouse.io/scaleai/jobs/4649903005)** at **Scale AI** — San Francisco, CA; New York, NY · `spark, snowflake` · _greenhouse_
+- **[Senior Staff Data Engineer, Data Stewardship](https://careers.airbnb.com/positions/7998356?gh_jid=7998356)** at **Airbnb** — San Francisco, CA · `spark, sql` · _greenhouse_
 - **[Data Engineer](https://job-boards.greenhouse.io/discord/jobs/8942144002)** at **Discord** — San Francisco Bay Area 🏥 · `dbt, python, sql` · _greenhouse_
 - **[Staff Data Engineer](https://job-boards.greenhouse.io/discord/jobs/8691572002)** at **Discord** — San Francisco Bay Area 🏥 · `dbt, python, sql` · _greenhouse_
 - **[Principal Engineer, Big Data Platform](https://www.pinterestcareers.com/jobs/?gh_jid=7683981)** at **Pinterest** — San Francisco, CA, US; Remote, US 🏥 · `spark, aws, python` · _greenhouse_
@@ -43,7 +40,8 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Lead Data Engineer](https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144)** at **Elastic** — United States 🏥 · `spark, dbt, airflow, kafka, gcp, python` · _greenhouse_
 - **[Senior Software Engineer, Perception Data Infrastructure](https://nuro.ai/careersitem?gh_jid=7736012)** at **Nuro** — Mountain View, California (HQ) · `python` · _greenhouse_
 - **[Senior Data Engineer](https://job-boards.greenhouse.io/aircapture/jobs/4680086006)** at **Aircapture** — Berkeley, CA · `dbt, airflow, aws, python, sql` · _greenhouse_
-- **[Data Platform Lead, Product Lifecycle Operations](https://boards.greenhouse.io/andurilindustries/jobs/5287472007?gh_jid=5287472007)** at **Anduril Industries** — Costa Mesa, California, United States 🤖 · `databricks, python, sql` · _greenhouse_
+- **[Data Platform Lead, Product Lifecycle Operations](https://boards.greenhouse.io/andurilindustries/jobs/5287472007?gh_jid=5287472007)** at **Anduril Industries** — Ashville, Ohio, United States; Boston, Massachusetts, United States; Costa Mesa, California, United States 🤖 · `databricks, python, sql` · _greenhouse_
+- **[Senior Data Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5180410007?gh_jid=5180410007)** at **Anduril Industries** — Costa Mesa, California, United States 🤖 · `pyspark, spark, dbt, airflow, aws, gcp` · _greenhouse_
 - **[Senior Data Engineer- Product Engineering](https://www.avepoint.com/careers/job-detail?gh_jid=8477786)** at **AvePoint** — New York, NY, USA 🏥 · `pyspark, spark, azure, python, sql` · _greenhouse_
 - **[Principal Data Engineer](https://job-boards.greenhouse.io/constantcontact/jobs/8348159)** at **Constant Contact** — Remote, US or Remote, Ontario, Canada · `spark, snowflake, dbt, airflow, aws, gcp` · _greenhouse_
 - **[Senior Software Engineer, Data Platform](https://job-boards.greenhouse.io/doximity/jobs/8395571)** at **Doximity** — San Francisco, CA or Remote (U.S.) 🏥🤖 · `snowflake, airflow, kafka, aws, python, sql` · _greenhouse_
@@ -52,9 +50,10 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Data Engineer - Platform Architecture](https://job-boards.eu.greenhouse.io/imc/jobs/5058661101)** at **IMC** — Chicago, United States 🤖 · `kafka, python, sql` · _greenhouse_
 - **[Staff Data Engineer](https://job-boards.greenhouse.io/palmettocleantech/jobs/5464732008)** at **Palmetto Clean Technology** — Remote - United States · `snowflake, dbt, airflow, aws, gcp, azure` · _greenhouse_
 - **[Data Engineer](https://job-boards.greenhouse.io/podium81/jobs/8439924)** at **Podium** — Lehi, Utah, Open to Remote 🤖 · `snowflake, dbt, kafka, aws, gcp, azure` · _greenhouse_
-- **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5292680007)** at **Scout Motors** — United States 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
 - **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5267570007)** at **Scout Motors** — Remote 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
+- **[Senior DataOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5292680007)** at **Scout Motors** — United States 🏥 · `databricks, pyspark, spark, aws, azure, python` · _greenhouse_
 - **[Data Engineer, Marketing](https://boards.greenhouse.io/spacex/jobs/8946048002?gh_jid=8946048002)** at **SpaceX** — San Francisco, CA 🏥 · `python, sql` · _greenhouse_
+- **[Data Infrastructure Operations Specialist II (Starlink)](https://boards.greenhouse.io/spacex/jobs/8995309002?gh_jid=8995309002)** at **SpaceX** — Palo Alto, CA 🏥 · _greenhouse_
 - **[Human Data Engineer](https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002)** at **SpaceX** — Palo Alto, CA 🏥🤖 · `python, sql` · _greenhouse_
 - **[Software Engineer, Data Engineering (X)](https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002)** at **SpaceX** — Palo Alto, CA 🏥 · `spark, kafka, python, sql` · _greenhouse_
 - **[Software Engineer, Inference (AI Data Engineering)](https://boards.greenhouse.io/spacex/jobs/8717350002?gh_jid=8717350002)** at **SpaceX** — Palo Alto, CA 🏥🤖 · `python` · _greenhouse_
@@ -74,19 +73,6 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Staff Data Engineer, Analytics](https://job-boards.greenhouse.io/afresh/jobs/6190684004)** at **Afresh** — Remote, San Francisco, California, United States 🏥 · `databricks, snowflake, dbt, airflow, sql` · _greenhouse_
 - **[Senior Data Engineer, Data Analytics](https://www.agilityrobotics.com/about/job-post?gh_jid=6237009004)** at **Agility Robotics** — Remote 🏥🤖 · `spark, airflow, aws, python` · _greenhouse_
 - **[Staff Software Engineer, Data Platform](https://www.agilityrobotics.com/about/job-post?gh_jid=6144405004)** at **Agility Robotics** — Remote 🏥 · `databricks, spark, kafka, aws, gcp, azure` · _greenhouse_
-- **[Senior Data Engineer](https://job-boards.greenhouse.io/verantos/jobs/6005324004)** at **Verantos** — Remote (U.S. based) 🏥 · `snowflake, dbt, aws, python` · _greenhouse_
-- **[Sr Software Engineer - Big Data](https://job-boards.greenhouse.io/verisign/jobs/7992990003)** at **Verisign** — Reston,Virginia,United States · `spark, kafka, python, terraform` · _greenhouse_
-- **[Senior DataOps Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4483519009)** at **Voyager Technologies, Inc.** — Remote - United States 🏥 · `spark, snowflake, dbt, airflow, kafka, aws` · _greenhouse_
-- **[Senior Data Engineer](https://careers.withwaymo.com/jobs?gh_jid=7438328)** at **Waymo** — Mountain View, California, USA · `spark, snowflake, kafka, python, sql` · _greenhouse_
-- **[Staff Tech Lead, ML Data Infrastructure and Inference Platform](https://careers.withwaymo.com/jobs?gh_jid=8142863)** at **Waymo** — Mountain View, CA, USA 🤖 · _greenhouse_
-- **[Senior Data Engineer](https://job-boards.greenhouse.io/wheelhouse/jobs/4697043005)** at **Wheelhouse** — United States (Remote) 🏥 · `aws, python, terraform` · _greenhouse_
-- **[Senior ETL Engineer](https://job-boards.greenhouse.io/world4822stri986des/jobs/5436770008)** at **WorldStrides** — United States 🏥 · `python, sql` · _greenhouse_
-- **[Senior Data Engineer - Global Team (India)](https://job-boards.greenhouse.io/yipitdata/jobs/7064418)** at **YipitData** — India Remote · `databricks, pyspark, spark, snowflake, dbt, airflow` · _greenhouse_
-- **[Lead Data Engineer - Healthcare Data & Audience Applications](https://job-boards.greenhouse.io/zetaglobal/jobs/5978158004)** at **Zeta Global** — Remote - United States 🏥🤖 · `databricks, spark, snowflake, airflow, kafka, aws` · _greenhouse_
-- **[Senior Software Engineer, Big Data](https://job-boards.greenhouse.io/ziprecruiter/jobs/6557032)** at **ZipRecruiter** — Remote 🏥 · `databricks, spark, kafka, azure, python` · _greenhouse_
-- **[Senior Software Engineer, Big Data, Tech Enablement](https://job-boards.greenhouse.io/ziprecruiter/jobs/8348432)** at **ZipRecruiter** — Remote 🏥🤖 · `spark, airflow, kafka, aws` · _greenhouse_
-- **[Software Engineer, Big Data](https://job-boards.greenhouse.io/ziprecruiter/jobs/8209764)** at **ZipRecruiter** — Remote 🏥 · `databricks, spark, kafka, azure, python` · _greenhouse_
-- **[Principal Software Engineer - Intelligent Data Platform](https://job-boards.greenhouse.io/zscaler/jobs/5255854007)** at **Zscaler** — Santa Clara, California, USA 🏥🤖 · `python` · _greenhouse_
 - **[Senior Operational Safety Data Engineer](https://jobs.lever.co/zoox/cfa4b2c7-0364-48a8-9c00-afc7ded98daf)** at **zoox** — Foster City, CA · _lever_
 - **[Senior Software Engineer - Simulation Data Platform](https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265)** at **zoox** — Foster City, CA · _lever_
 - **[Staff Data Engineer](https://jobs.lever.co/agiloft/5372c895-388d-4313-ba0c-bec4b4b2129f)** at **agiloft** — United States · _lever_
@@ -186,8 +172,6 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Senior Data Engineer](https://jobs.ashbyhq.com/Strava/e8c0730d-6a6f-451f-83e0-309c12bf405e)** at **strava** — Strava SF 🏥 · `databricks, spark, snowflake, dbt, airflow, kafka` · _ashby_
 - **[Senior Data Engineer](https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851)** at **trust-wallet** — Remote - Global · `databricks, spark, dbt, kafka, aws, gcp` · _ashby_
 - **[Senior Engineer, AI & Data Platform](https://jobs.ashbyhq.com/vantageanalytics/ba2cc36b-903e-4a67-8d82-5330e9784193)** at **vantageanalytics** — Toronto - Remote 🤖 · `snowflake, dbt, python, sql` · _ashby_
-- **[Staff Data Engineer](https://jobs.ashbyhq.com/wellth/9f259603-15b8-4874-bab7-5e5380abf8fa)** at **wellth** — Remote 🏥 · `dbt, airflow, aws` · _ashby_
-- **[Senior Data Engineer](https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb)** at **wellth** — Remote 🏥 · `snowflake, dbt, airflow, aws, python, sql` · _ashby_
 - **[Senior Data Engineer](https://jobs.ashbyhq.com/worldly/80002c19-4c52-4088-990f-f79e486bf3cf)** at **worldly** — United States - Remote 🏥🤖 · `dbt, airflow, kafka, aws, python, sql` · _ashby_
 - **[Sr. Data Engineer](https://jobs.ashbyhq.com/xona-space/7787cec5-d82e-4b61-bf15-53859582e411)** at **xona-space** — Burlingame, California · `pyspark, spark, airflow, kafka, aws, python` · _ashby_
 - **[Data Engineer - Platform](https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d)** at **yobi** — Remote (US + Canada Only) 🤖 · `databricks, spark, airflow, python` · _ashby_
