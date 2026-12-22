@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7808)
 hingehealth
 maven
 spring
@@ -215,13 +215,12 @@ airworks
 aiserajobs
 aisquared
 aiven36
-ajtutoring
 akayshaenergy
 akoya
 akriveiatherapeutics
-akunacapital
-alabamatitleloansinc
+alaika
 alamarbiosciences
+alayacare
 alby
 alchemy
 alcority
@@ -7812,7 +7811,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3008)
+## lever (3010)
 netflix
 spotify
 shopify
@@ -7857,8 +7856,11 @@ upstart
 nuro2
 anysignal
 aofl
+firemon
+hermeus
 shieldai
 teleo
+veeva
 zushealth
 10up-2
 174powerglobal
@@ -7885,6 +7887,7 @@ zushealth
 7geese
 8thlight
 8x8
+90seconds
 99taxis
 abacus
 ablspacesystems
@@ -7943,6 +7946,7 @@ airhouse
 airprotein
 airship
 airshipsyndicate
+airtm
 airwallex
 aisafety
 aiwyn
@@ -8254,7 +8258,6 @@ brainnest
 brainstorminc
 brand-knew
 braveventurelabs
-braviantholdings
 brazoderecho
 breakwatertech
 brewbike
@@ -8519,6 +8522,7 @@ crunchbase
 crusoeenergy
 cruxinformatics
 crypto-innovation
+crytek
 csaassociates
 culturetrip
 curbio
@@ -9020,6 +9024,7 @@ hexagonusfederal
 heyjane
 hicleo
 highfidelity
+highlandfleets-2
 highlight
 highspot
 highwirepr
@@ -9396,7 +9401,6 @@ lykospbc
 lyra
 lyraclinical
 lyracollective
-lyrahealth
 lyrebirdstudio
 lyterian
 m-kopa
@@ -10207,7 +10211,6 @@ sigfig-2
 sightviewsoftware
 signal
 signalfx
-significanceinc
 signinsolutions
 silasg
 silo
@@ -10328,7 +10331,6 @@ stoic
 stormforge
 storygrounds
 storyprotocol
-straighterline
 strapi
 streetcontext
 streetlightdata
@@ -10687,7 +10689,7 @@ vippetcare
 vir
 virtuous
 virtus
-viseven
+visby
 visier
 visioncritical
 vistarmedia-2
@@ -10774,7 +10776,6 @@ xfers
 xilis
 xmodesocial
 xometry
-xsolla
 xxartists
 yardzen
 yassir
@@ -10822,7 +10823,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1066)
+## ashby (1067)
 mercury
 together
 replicate
@@ -11019,6 +11020,7 @@ clarisights
 clarity
 classavo
 clean-nutraceuticals
+clearvector
 cleric
 clicklease
 climatiq
@@ -11496,6 +11498,7 @@ openphilanthropy
 openstore
 operator
 opfoundation
+optimum
 opus-training
 orb
 orbitalmaterials
@@ -11521,6 +11524,7 @@ parallel-fluidics
 parasol
 parcha
 pareto-ai
+parkade
 parrot
 passthrough
 pathmentalhealth
@@ -11626,7 +11630,6 @@ roalddahl
 robin-ai
 rockerbox
 rocketplace
-rollstack
 rollup
 rooser
 rootglobal
@@ -11754,7 +11757,6 @@ talos-network
 tandem
 tavily
 teachfx
-teal-health
 tealhq
 teambridge
 techpolicyfellowship
