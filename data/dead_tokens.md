@@ -215,13 +215,13 @@ airworks
 aiserajobs
 aisquared
 aiven36
+ajtutoring
 akayshaenergy
 akoya
 akriveiatherapeutics
-akuity
 akunacapital
-alaika
-alayacare
+alabamatitleloansinc
+alamarbiosciences
 alby
 alchemy
 alcority
@@ -7812,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3005)
+## lever (3008)
 netflix
 spotify
 shopify
@@ -7857,8 +7857,6 @@ upstart
 nuro2
 anysignal
 aofl
-multiplylabs
-sfgiants
 shieldai
 teleo
 zushealth
@@ -7913,7 +7911,6 @@ adaptavist
 adcolony
 addx
 adeptailabs
-adidevelopments
 adtech
 adthena
 advancednavigation
@@ -8257,6 +8254,7 @@ brainnest
 brainstorminc
 brand-knew
 braveventurelabs
+braviantholdings
 brazoderecho
 breakwatertech
 brewbike
@@ -8369,6 +8367,7 @@ checkmate
 checkout
 chefrobotics
 cherrytechnologies
+chestnutcarbon
 chicago2024
 chironhealth
 chooose
@@ -9397,6 +9396,7 @@ lykospbc
 lyra
 lyraclinical
 lyracollective
+lyrahealth
 lyrebirdstudio
 lyterian
 m-kopa
@@ -10207,6 +10207,7 @@ sigfig-2
 sightviewsoftware
 signal
 signalfx
+significanceinc
 signinsolutions
 silasg
 silo
@@ -10686,6 +10687,7 @@ vippetcare
 vir
 virtuous
 virtus
+viseven
 visier
 visioncritical
 vistarmedia-2
@@ -10772,6 +10774,7 @@ xfers
 xilis
 xmodesocial
 xometry
+xsolla
 xxartists
 yardzen
 yassir
@@ -10819,7 +10822,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1062)
+## ashby (1066)
 mercury
 together
 replicate
@@ -10872,6 +10875,7 @@ alpaca
 alpha
 alpinex
 altercall
+ambral
 ameba
 amper
 anagram
@@ -11225,6 +11229,7 @@ gitbook
 gitpod
 gitstart
 gladia
+glow25
 glyphic
 goanagram
 gohenry
@@ -11233,6 +11238,7 @@ goodcover
 goodlord
 goodship
 gorilla
+gotphoto
 govworx
 gptzero
 gradia
@@ -11332,6 +11338,7 @@ kilocode
 kingdomsupercultures
 kintsugi
 kittl
+kiwi-com
 klarity
 kodif
 krepling
@@ -11502,7 +11509,6 @@ oxio
 ozone
 pace
 pacificfusion
-pactfi
 pageport
 pagos
 pahdo
@@ -11878,6 +11884,7 @@ youdotcom
 yumaai
 yupp-ai
 yutori
+zayzoon
 zealy
 zircuit
 zolplay
