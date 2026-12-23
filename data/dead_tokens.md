@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7809)
+## greenhouse (7811)
 hingehealth
 maven
 spring
@@ -211,22 +211,24 @@ airlifttechnologies
 airpacairlines
 airspeed
 airtime
+airup
 airworks
 aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akerotherapeutics
-akko
 akoya
-akqa
 akriveiatherapeutics
-akunacapital
+akuity
+alabamatitleloansinc
+alaika
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
+alertmedia
+alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7812,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3006)
+## lever (3013)
 netflix
 spotify
 shopify
@@ -8155,6 +8157,7 @@ beanstalkagtech
 beautyhaul
 bebop
 bedrockocean
+beedie
 beemenergy
 beetalents
 bellhops
@@ -8361,6 +8364,7 @@ chamberofprogress
 change
 channelape
 chariot
+charter-impact
 chartio
 chatmeter
 checkmate
@@ -8754,6 +8758,7 @@ femalefounders-fund
 fevo
 ffws
 fiddlerlabs
+fieldnation
 fightcamp
 figma
 financeinabox
@@ -8986,6 +8991,7 @@ hash
 hatch
 hatchcard
 haus
+hawaiianhost
 hawkemedia
 hazelanalytics
 hdvi
@@ -9098,6 +9104,7 @@ improvadoio
 inato
 inboxlab
 incandescent
+incompasshealth
 indebted
 indico
 indigoag
@@ -9532,6 +9539,7 @@ moego
 mojo-video
 molcure
 molekule
+moltenindustries
 moment-ranks
 momentfactory
 momenti-inc
@@ -9785,6 +9793,7 @@ peddie
 pelago
 pennylane
 pento
+penumbrainc
 peoplefun
 percipient
 percona
@@ -9883,6 +9892,7 @@ primary-2
 primarybio
 primaryvc
 primechiefofstaff
+primee
 primemoverslab
 princesspolly
 printavo
@@ -10711,7 +10721,6 @@ vrsystems
 vtex
 vts
 vvt
-wachter
 wahi
 waitrapp
 walnut
@@ -10820,7 +10829,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1068)
+## ashby (1067)
 mercury
 together
 replicate
@@ -11237,7 +11246,6 @@ goodcover
 goodlord
 goodship
 gorilla
-gotphoto
 govworx
 gptzero
 gradia
