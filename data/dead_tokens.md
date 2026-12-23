@@ -216,17 +216,17 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
+akerotherapeutics
+akko
 akoya
+akqa
 akriveiatherapeutics
-alabamatitleloansinc
-alaika
+akunacapital
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
-alertmedia
-alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7812,7 +7812,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3010)
+## lever (3006)
 netflix
 spotify
 shopify
@@ -7857,7 +7857,6 @@ upstart
 nuro2
 anysignal
 aofl
-hermeus
 shieldai
 teleo
 zushealth
@@ -7919,7 +7918,6 @@ adventus
 adverum
 aechelon
 aeler
-aeratechnology
 aerialapplications
 afarmedia
 affinity
@@ -7962,7 +7960,6 @@ algotive
 alice
 alictus
 alida
-alifsemi
 alignable
 alkymi
 allata
@@ -8358,7 +8355,6 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -10630,7 +10626,6 @@ upmetrics
 upside
 upstox
 upwork
-usasurveyjob
 usecipher
 useinsider
 useloom
@@ -10716,6 +10711,7 @@ vrsystems
 vtex
 vts
 vvt
+wachter
 wahi
 waitrapp
 walnut
@@ -10824,7 +10820,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1067)
+## ashby (1068)
 mercury
 together
 replicate
@@ -11736,6 +11732,7 @@ superorder
 superplane
 supertokens
 surreal
+susteon
 suzy
 swans
 sweep
