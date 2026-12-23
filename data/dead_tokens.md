@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7808)
+## greenhouse (7809)
 hingehealth
 maven
 spring
@@ -218,6 +218,7 @@ aiven36
 akayshaenergy
 akoya
 akriveiatherapeutics
+alabamatitleloansinc
 alaika
 alamarbiosciences
 alayacare
@@ -7856,11 +7857,9 @@ upstart
 nuro2
 anysignal
 aofl
-firemon
 hermeus
 shieldai
 teleo
-veeva
 zushealth
 10up-2
 174powerglobal
@@ -7887,7 +7886,6 @@ zushealth
 7geese
 8thlight
 8x8
-90seconds
 99taxis
 abacus
 ablspacesystems
@@ -7921,6 +7919,7 @@ adventus
 adverum
 aechelon
 aeler
+aeratechnology
 aerialapplications
 afarmedia
 affinity
@@ -7946,7 +7945,6 @@ airhouse
 airprotein
 airship
 airshipsyndicate
-airtm
 airwallex
 aisafety
 aiwyn
@@ -7964,6 +7962,7 @@ algotive
 alice
 alictus
 alida
+alifsemi
 alignable
 alkymi
 allata
@@ -8348,6 +8347,7 @@ causal-app
 ccmr3
 cdcfoundation
 cef
+celaralabs
 celestia
 celo
 centerfield
@@ -8358,6 +8358,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8522,7 +8523,6 @@ crunchbase
 crusoeenergy
 cruxinformatics
 crypto-innovation
-crytek
 csaassociates
 culturetrip
 curbio
@@ -9127,7 +9127,6 @@ innablr
 innovafeed
 innovationdept
 insightm
-insomniacookies
 inspiration-mobility
 instawork
 instituteforproteininnovation
@@ -10053,6 +10052,7 @@ revero
 revhealth
 review
 reviewtrackers
+reviverx
 revolut
 revolutionparts
 revzilla
@@ -10630,6 +10630,7 @@ upmetrics
 upside
 upstox
 upwork
+usasurveyjob
 usecipher
 useinsider
 useloom
