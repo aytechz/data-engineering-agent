@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7811)
+## greenhouse (7810)
 hingehealth
 maven
 spring
@@ -217,11 +217,11 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
+akerotherapeutics
 akoya
+akqa
 akriveiatherapeutics
 akuity
-alabamatitleloansinc
-alaika
 alamarbiosciences
 alayacare
 alby
@@ -230,7 +230,6 @@ alcority
 alertmedia
 alethea
 alexispointe
-alfredbeneschco
 algolia
 align
 align46
@@ -7814,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3013)
+## lever (3009)
 netflix
 spotify
 shopify
@@ -7859,6 +7858,7 @@ upstart
 nuro2
 anysignal
 aofl
+palantir
 shieldai
 teleo
 zushealth
@@ -7928,6 +7928,7 @@ afreshtechnologies
 afterpaytouch
 agentnoon
 agerpoint
+agile-defense
 agilesearch
 agotai
 agreena
@@ -7992,6 +7993,7 @@ analog
 analogfolk
 analuisa
 ancestry
+andersencorp
 anduril
 angaza
 angel
@@ -8003,6 +8005,7 @@ anjuna
 anlatan
 annalise
 anomalo
+anotherco
 anovium
 ansira
 anthropic
@@ -8091,7 +8094,6 @@ attackiq
 attentive
 attentivemobile
 attn
-attovia-therapeutics
 audius
 augmedix
 augustbioservices
@@ -8157,7 +8159,6 @@ beanstalkagtech
 beautyhaul
 bebop
 bedrockocean
-beedie
 beemenergy
 beetalents
 bellhops
@@ -8364,7 +8365,6 @@ chamberofprogress
 change
 channelape
 chariot
-charter-impact
 chartio
 chatmeter
 checkmate
@@ -8378,6 +8378,7 @@ chooose
 chooosejobs
 choose
 chronicled-2
+churchatthepark
 chyronhego
 cinchy
 ciphertrace
@@ -8991,7 +8992,6 @@ hash
 hatch
 hatchcard
 haus
-hawaiianhost
 hawkemedia
 hazelanalytics
 hdvi
@@ -9104,7 +9104,6 @@ improvadoio
 inato
 inboxlab
 incandescent
-incompasshealth
 indebted
 indico
 indigoag
@@ -9215,7 +9214,6 @@ kaizenplatform
 kamcord
 kandji
 kaporcapital
-kapwing
 karat
 kasheesh
 kava
@@ -9299,6 +9297,7 @@ latticehq
 launchdarkly
 launcherspace
 launchhouse
+lavictoria
 leadbank
 leadgenius
 leadr
@@ -9539,7 +9538,6 @@ moego
 mojo-video
 molcure
 molekule
-moltenindustries
 moment-ranks
 momentfactory
 momenti-inc
@@ -9793,7 +9791,6 @@ peddie
 pelago
 pennylane
 pento
-penumbrainc
 peoplefun
 percipient
 percona
@@ -9892,7 +9889,6 @@ primary-2
 primarybio
 primaryvc
 primechiefofstaff
-primee
 primemoverslab
 princesspolly
 printavo
@@ -10313,7 +10309,6 @@ stackedsp
 stackhawk
 stacksfoundation
 starburstdata
-stardog
 starknet
 starship
 startuplifers
@@ -10829,7 +10824,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1067)
+## ashby (1070)
 mercury
 together
 replicate
@@ -10899,6 +10894,7 @@ appliedlabs
 apply-opengradient
 appsmith
 apron
+arbor
 arborxr
 arcada
 argolabs
@@ -11040,6 +11036,7 @@ codegen
 codeium
 coinhako
 columntax
+comity
 comm
 commandbar
 commit
@@ -11456,6 +11453,7 @@ multion
 multivmlabs
 museapp
 myedspacecareers
+myriad-ai
 n43-studio
 nabucasa
 naptha
