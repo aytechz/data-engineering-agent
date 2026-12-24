@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7811)
+## greenhouse (7810)
 hingehealth
 maven
 spring
@@ -214,16 +214,15 @@ airtime
 airup
 airworks
 aiserajobs
-aisi
 aisquared
 aiven36
-ajtutoring
+ajboggs
 akayshaenergy
+akerotherapeutics
 akoya
 akriveiatherapeutics
-akuity
-akunacapital
-alabamatitleloansinc
+alamarbiosciences
+alayacare
 alby
 alchemy
 alcority
@@ -7814,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3015)
+## lever (3014)
 netflix
 spotify
 shopify
@@ -8794,7 +8793,6 @@ flightcx
 flipfit
 flipster
 flockjay
-florence
 floridadems
 flowerave
 flowfoundation
@@ -10831,7 +10829,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1073)
+## ashby (1074)
 mercury
 together
 replicate
@@ -11305,6 +11303,7 @@ hydra
 hyperliminal
 hyperspell
 iacollaborative
+icon
 impossible-foods
 inceptive
 indent
