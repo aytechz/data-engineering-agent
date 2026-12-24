@@ -217,11 +217,11 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akerotherapeutics
 akoya
-akqa
 akriveiatherapeutics
-akuity
+akunacapital
+alabamatitleloansinc
+alaika
 alamarbiosciences
 alayacare
 alby
@@ -7813,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3009)
+## lever (3011)
 netflix
 spotify
 shopify
@@ -7858,7 +7858,6 @@ upstart
 nuro2
 anysignal
 aofl
-palantir
 shieldai
 teleo
 zushealth
@@ -7928,7 +7927,6 @@ afreshtechnologies
 afterpaytouch
 agentnoon
 agerpoint
-agile-defense
 agilesearch
 agotai
 agreena
@@ -7993,7 +7991,6 @@ analog
 analogfolk
 analuisa
 ancestry
-andersencorp
 anduril
 angaza
 angel
@@ -8005,7 +8002,6 @@ anjuna
 anlatan
 annalise
 anomalo
-anotherco
 anovium
 ansira
 anthropic
@@ -8234,6 +8230,7 @@ bodo
 bodyport
 boldbusiness
 boltbio
+boltjobs
 bombfell
 bonfirestudios
 bonial-2
@@ -8301,6 +8298,7 @@ button
 buyboxexperts
 bvaccel
 c16bio
+cabonorte
 call9
 callistomedia
 calm
@@ -9258,6 +9256,7 @@ kochava
 koddi
 kodex
 kodiak
+kogniz
 koho
 kokonetworks
 koldpartners
@@ -9285,6 +9284,7 @@ kyte
 kyverna
 laagencia
 labelbox
+lacunatechnologies
 lahaus
 lambdal
 lambdaschool
@@ -10117,6 +10117,7 @@ rupa
 rushdownstudio
 rw1
 rxsavingssolutions-2
+rylo
 ryzlabs
 saagie
 safeai
@@ -10238,6 +10239,7 @@ skill-lync
 skilljar
 skillshare
 skims
+skipscooters
 skulabs
 skygrid
 skypointcloud
