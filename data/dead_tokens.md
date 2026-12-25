@@ -216,18 +216,18 @@ airworks
 aiserajobs
 aisquared
 aiven36
-ajboggs
 akayshaenergy
-akerotherapeutics
 akoya
+akqa
 akriveiatherapeutics
+akuity
+akunacapital
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
 alertmedia
-alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7813,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3014)
+## lever (3016)
 netflix
 spotify
 shopify
@@ -8023,6 +8023,7 @@ api-ux
 apible
 apogeetherapeutics
 apollo
+apolloagriculture
 apollographql
 aposto
 appacademy
@@ -9182,6 +9183,7 @@ jellysmack
 jina-ai
 jiostar
 jobcase
+jobgether
 jockmkt
 joebiden
 joinclubhouse
