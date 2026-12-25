@@ -218,16 +218,16 @@ aisquared
 aiven36
 akayshaenergy
 akoya
-akqa
 akriveiatherapeutics
-akuity
 akunacapital
+alabamatitleloansinc
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
 alertmedia
+alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7813,7 +7813,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3016)
+## lever (3015)
 netflix
 spotify
 shopify
@@ -9183,7 +9183,6 @@ jellysmack
 jina-ai
 jiostar
 jobcase
-jobgether
 jockmkt
 joebiden
 joinclubhouse
@@ -10831,7 +10830,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1074)
+## ashby (1076)
 mercury
 together
 replicate
@@ -10948,6 +10947,7 @@ bedrock
 beeper
 bench
 bentoml
+bettercloud
 beyondsports
 bhblasted
 biconomy
@@ -11107,6 +11107,7 @@ deeptune
 deepwalk
 definelycareers
 delfa
+delphi
 delphos-labs
 deltia
 delve
