@@ -220,6 +220,7 @@ aiven36
 akayshaenergy
 akoya
 akriveiatherapeutics
+akunacapital
 alabamatitleloansinc
 alaika
 alamarbiosciences
@@ -227,7 +228,6 @@ alayacare
 alby
 alchemy
 alcority
-alertmedia
 alethea
 alexispointe
 alfredbeneschco
@@ -7814,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3022)
+## lever (3019)
 netflix
 spotify
 shopify
@@ -8387,7 +8387,6 @@ circlemedical
 circlepharma
 circonus
 circulo
-cirquedusoleil
 cision
 citadelsecurityusa
 citcon
@@ -8488,7 +8487,6 @@ contrastsecurity
 convai-technologies-inc
 conversantgroup
 conversenow
-conversica
 copiapower
 copilotmoney
 copper
@@ -8528,7 +8526,6 @@ cruxinformatics
 crypto-innovation
 csaassociates
 culturetrip
-curai
 curbio
 curefit
 curieco
@@ -8546,7 +8543,6 @@ cye
 cyngn
 cyvl-ai
 d-edge
-dadavidson
 daedalean
 daniels-sharpsmart
 darkslope
@@ -8803,7 +8799,6 @@ flockjay
 floridadems
 flowerave
 flowfoundation
-flowlife
 flowspace
 flpstudio
 fluence
@@ -10716,6 +10711,7 @@ vivsoft
 vivun
 vizion
 vngrs
+vo2-group
 voleon
 volka
 voltacharging
@@ -10812,6 +10808,7 @@ zeitgold
 zeller
 zendesk
 zendrive
+zeneducate
 zenogroup
 zentail
 zenysis
