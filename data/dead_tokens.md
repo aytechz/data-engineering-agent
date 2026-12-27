@@ -218,9 +218,9 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akidolabs
 akoya
 akriveiatherapeutics
+alabamatitleloansinc
 alaika
 alamarbiosciences
 alayacare
@@ -7814,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3024)
+## lever (3022)
 netflix
 spotify
 shopify
@@ -7931,7 +7931,6 @@ agerpoint
 agilesearch
 agotai
 agreena
-ahschc
 aicamp
 aidaly
 aidash
@@ -7957,7 +7956,6 @@ alation
 albedo
 alchemy
 alcion
-aldar
 aleysian
 algolia
 algotive
@@ -8109,7 +8107,6 @@ av
 ava
 avalabs
 avalanchestudios
-avalerehealth
 avante
 avantstay
 avela
@@ -8176,7 +8173,6 @@ better
 betterlifepartners
 betterplaceforests
 beyond-creative
-beyondcloudconsulting
 beyondmeat
 beyondpricing
 bfp
@@ -8187,7 +8183,6 @@ bigtime
 bill
 bimone
 binti
-bioagilytix
 biobot
 bioenergydevco
 biorender
@@ -8392,6 +8387,7 @@ circlemedical
 circlepharma
 circonus
 circulo
+cirquedusoleil
 cision
 citadelsecurityusa
 citcon
@@ -8422,7 +8418,6 @@ clozd
 clubassist
 clubhouse
 cnmllp
-coalfire
 cocodelivery
 coda
 codapayments
@@ -8493,6 +8488,7 @@ contrastsecurity
 convai-technologies-inc
 conversantgroup
 conversenow
+conversica
 copiapower
 copilotmoney
 copper
@@ -8532,6 +8528,7 @@ cruxinformatics
 crypto-innovation
 csaassociates
 culturetrip
+curai
 curbio
 curefit
 curieco
@@ -8549,6 +8546,7 @@ cye
 cyngn
 cyvl-ai
 d-edge
+dadavidson
 daedalean
 daniels-sharpsmart
 darkslope
@@ -8761,7 +8759,6 @@ fathomradiant
 fazzfinancial
 federato
 feedmedia
-fehrandpeers
 fellowshiplifeinc
 femalefounders-fund
 fevo
@@ -8806,6 +8803,7 @@ flockjay
 floridadems
 flowerave
 flowfoundation
+flowlife
 flowspace
 flpstudio
 fluence
