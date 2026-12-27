@@ -218,9 +218,9 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
+akidolabs
 akoya
 akriveiatherapeutics
-alabamatitleloansinc
 alaika
 alamarbiosciences
 alayacare
@@ -7814,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3017)
+## lever (3024)
 netflix
 spotify
 shopify
@@ -7857,7 +7857,6 @@ ramp2
 scaleai2
 upstart
 nuro2
-actian
 anysignal
 aofl
 shieldai
@@ -7932,6 +7931,7 @@ agerpoint
 agilesearch
 agotai
 agreena
+ahschc
 aicamp
 aidaly
 aidash
@@ -7957,6 +7957,7 @@ alation
 albedo
 alchemy
 alcion
+aldar
 aleysian
 algolia
 algotive
@@ -8108,6 +8109,7 @@ av
 ava
 avalabs
 avalanchestudios
+avalerehealth
 avante
 avantstay
 avela
@@ -8174,6 +8176,7 @@ better
 betterlifepartners
 betterplaceforests
 beyond-creative
+beyondcloudconsulting
 beyondmeat
 beyondpricing
 bfp
@@ -8184,6 +8187,7 @@ bigtime
 bill
 bimone
 binti
+bioagilytix
 biobot
 bioenergydevco
 biorender
@@ -8418,6 +8422,7 @@ clozd
 clubassist
 clubhouse
 cnmllp
+coalfire
 cocodelivery
 coda
 codapayments
@@ -8756,6 +8761,7 @@ fathomradiant
 fazzfinancial
 federato
 feedmedia
+fehrandpeers
 fellowshiplifeinc
 femalefounders-fund
 fevo
@@ -10109,6 +10115,7 @@ root16
 roserocket
 roundglass
 routethis
+rovio-2
 roy-cooper
 royal
 rqteam
