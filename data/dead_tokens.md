@@ -218,16 +218,16 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
+akidolabs
 akoya
 akriveiatherapeutics
-akunacapital
-alabamatitleloansinc
 alaika
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
+alertmedia
 alethea
 alexispointe
 alfredbeneschco
@@ -8862,6 +8862,7 @@ gametime
 gamma
 gantri
 gantry
+gate
 gather-health
 gatherai
 gatheround
@@ -10039,6 +10040,7 @@ republic
 reputation
 request
 rescale
+researchgate
 residenthome
 resilience
 resilientco
@@ -10711,7 +10713,6 @@ vivsoft
 vivun
 vizion
 vngrs
-vo2-group
 voleon
 volka
 voltacharging
@@ -10808,7 +10809,6 @@ zeitgold
 zeller
 zendesk
 zendrive
-zeneducate
 zenogroup
 zentail
 zenysis
