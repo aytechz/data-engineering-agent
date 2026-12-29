@@ -205,6 +205,7 @@ agoralabinc
 agoric
 aifleet
 aipalette
+aippublishing
 airbase
 aircore
 airia
@@ -219,16 +220,15 @@ aisquared
 aiven36
 akayshaenergy
 akoya
-akqa
 akriveiatherapeutics
 akuity
-alaika
 alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
 alertmedia
+alethea
 alexispointe
 alfredbeneschco
 algolia
@@ -7814,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3043)
+## lever (3024)
 netflix
 spotify
 shopify
@@ -7861,7 +7861,6 @@ anysignal
 aofl
 shieldai
 teleo
-zoox
 zushealth
 10up-2
 174powerglobal
@@ -7992,7 +7991,6 @@ anagram
 analog
 analogfolk
 analuisa
-anavationllc
 ancestry
 anduril
 angaza
@@ -8361,6 +8359,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cfgi
 chain
 chainlink
 chamberofprogress
@@ -8937,7 +8936,6 @@ goodgamestudios
 goodrx
 gordian-bio
 gorgias
-gorh
 gorillalogic
 goshippo
 gotit
@@ -9554,7 +9552,6 @@ moment-ranks
 momentfactory
 momenti-inc
 momentum-inc
-momsmeals
 moneyboxapp
 moneytree
 monumental
@@ -9696,7 +9693,6 @@ ogury
 oleria-security
 omni-network
 onaroll
-onceuponafarm
 ondeck
 ondofinance
 oneconcern
@@ -9872,7 +9868,6 @@ popsockets
 portoro
 poshtech
 possiblefinance
-postera
 potentialmotors
 potloc
 powdevs
@@ -9889,12 +9884,10 @@ ppslrswmo
 ppsp
 ppswo
 practicebetter
-precede
 prefixbox
 preligens
 prelim
 premia
-premiertruck
 prescriptivedata
 prestashop
 prestigedevelopment
@@ -10235,7 +10228,6 @@ sightviewsoftware
 signal
 signalfx
 signinsolutions
-sila
 silasg
 silo
 silvercar
@@ -10283,7 +10275,6 @@ snowplowanalytics
 socialchorus
 socialtables
 softrams
-solestial
 soloavt
 solutionsjournalism
 solutuslegal
@@ -10513,7 +10504,6 @@ thewanderlustgroup
 thewire-media
 thezebra
 thinair
-thinkahead
 thinkcyte
 thinkful
 thinkhr
@@ -10543,7 +10533,6 @@ titan
 titanx
 titmouse
 tivix
-tkda
 tlnt
 todaytixgroup
 token
@@ -10587,7 +10576,6 @@ treecard
 trela
 trella
 trengobv
-tribe-payments
 trilogyfederal
 trio
 trip-ninja
@@ -10669,7 +10657,6 @@ utopialabs
 utvate
 v2sa
 valence
-valiantys
 valinor
 valoremreply
 vannevarlabs-2
@@ -10720,7 +10707,6 @@ vir
 virtuous
 virtus
 visby
-viseven
 visier
 visioncritical
 vistarmedia-2
@@ -10797,8 +10783,6 @@ workos
 workramp
 woven-planet
 wristcheck
-wwprosolutions
-wyetechllc
 wyld
 wyze
 x1creditcard
@@ -10809,7 +10793,6 @@ xfers
 xilis
 xmodesocial
 xometry
-xsolla
 xxartists
 yardzen
 yassir
@@ -10848,10 +10831,8 @@ zinccollective
 zipari
 zipongo
 zivaro
-zocks
 zoomer
 zoomprop
-zopa
 zotecpartners
 zowie
 zumper
@@ -10859,7 +10840,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1081)
+## ashby (1082)
 mercury
 together
 replicate
@@ -11048,6 +11029,7 @@ chapter
 character
 characterbio
 charlie
+charthop
 chattermill
 chillchat
 chipstack
