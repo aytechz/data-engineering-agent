@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7747)
+## greenhouse (7811)
 hingehealth
 maven
 spring
@@ -219,81 +219,145 @@ aisquared
 aiven36
 akayshaenergy
 akoya
+akqa
 akriveiatherapeutics
+akuity
+alaika
+alamarbiosciences
+alayacare
 alby
 alchemy
 alcority
+alertmedia
 alexispointe
+alfredbeneschco
+algolia
 align
+align46
+aligned
 alignerr
+alku
+alkujobs
 alkymi
 allakos
 allarahealth
 allbirds
 allbirdsretail
 allbooked
+allcareers
 allconnect
 allegro
 allencontrolsystems
+allenintegratedsolutions
 allergandatalabs
 alleycorp
+alliancedefendingfreedom
 alliedglobalmarketing
+allinc
 allinternal
+alloy
 allscripts
+alltrna
 allturtles
+allwebleads
+allworthfinancial
 alma
 alma31
 aloft
+alohacollection
+aloyoga
+alpaca
 alpenlabs
+alpha9oncology
 alphaalternatives
 alphaawmeur
+alphagrepsecurities
 alphahawaii
+alphalion
+alphapublicschools
+alphasense
+alphasensehelsinki
+alphasenseindia
+alphasights
+alphasightsresumedrop
+alphataraxia
+alpineeagle
 alpineinternships
 alpineinvestors
 alt
 altamirafreelance
+altamiratechnologies
 altanaai
+altentechnologyusa
 alteradigitalhealth
 alteradigitalhealthcanada
 alteradigitalhealthindia
 alterahealth
+altisales
 altium
 alto
 altoira
+altoslabs
 altovita
 altpep
 altro
+altruist
 altruistiq
 altscore
+alu
+aluinternalopenings
 alumis
+alumniventures
+alvys
 alx
+alxafrica
+amaehealth
+amarok
 amb
+ambercharterschools
 ambiencehealthcare
 ambient
 ambientai
 ambiententerprises
+ambiqmicroinc
 ambit
 amcrawfordinc
 amdaris
 amedigital
+ameelio
+amendconsulting
 amenitiz
 americaneedsyou
+americanfloodcoalition
+americaninstitutesforresearch
 americanmarketingassociation
 americannational
 americaspromisealliance
 amika
 aminohealth
 amitechsolutions
+amity
+amnh
+amoriabond
 amount
+amperesand
+amperity
+amperon
 ampersand
 ampla
 amplehair
+amplemarket
 ampliform
+ampsortation
 amra
 amtrav
 amun
 amwell
+amylyx
 anaconda
+analyst1
+analyticservicesinc
+anaplan
 anchanto
 anchorage
 anchorpoint
@@ -7750,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3026)
+## lever (3043)
 netflix
 spotify
 shopify
@@ -7797,6 +7861,7 @@ anysignal
 aofl
 shieldai
 teleo
+zoox
 zushealth
 10up-2
 174powerglobal
@@ -7805,7 +7870,6 @@ zushealth
 1910genetics
 1password
 21
-21hhs
 2a
 2brains
 3box
@@ -7928,6 +7992,7 @@ anagram
 analog
 analogfolk
 analuisa
+anavationllc
 ancestry
 anduril
 angaza
@@ -8401,6 +8466,7 @@ complex
 comply
 composer
 compound-2
+computercare
 comtravo
 concordnow
 conduit
@@ -8791,6 +8857,7 @@ fullscreen
 fullstacklabs
 fundapps
 fundera
+fundrise
 fuse
 futurelaboratori
 fynd
@@ -8848,7 +8915,6 @@ glints
 glitch
 global-elite
 globalelitecareers
-globalstrategygroup
 gloo
 glowforge
 glu
@@ -8871,6 +8937,7 @@ goodgamestudios
 goodrx
 gordian-bio
 gorgias
+gorh
 gorillalogic
 goshippo
 gotit
@@ -8909,6 +8976,7 @@ guidewire
 guild
 gurobioptimization
 guusto
+gynger
 habito
 hackerone
 hadrian
@@ -8931,7 +8999,6 @@ harvest-2
 hash
 hatch
 hatchcard
-hatchit
 haus
 hawkemedia
 hazelanalytics
@@ -9487,6 +9554,7 @@ moment-ranks
 momentfactory
 momenti-inc
 momentum-inc
+momsmeals
 moneyboxapp
 moneytree
 monumental
@@ -9628,6 +9696,7 @@ ogury
 oleria-security
 omni-network
 onaroll
+onceuponafarm
 ondeck
 ondofinance
 oneconcern
@@ -9803,6 +9872,7 @@ popsockets
 portoro
 poshtech
 possiblefinance
+postera
 potentialmotors
 potloc
 powdevs
@@ -9810,6 +9880,7 @@ ppaz
 ppgnnj
 ppgt
 pplwise
+ppmontana
 ppncny
 ppnyc
 pprm
@@ -9818,10 +9889,12 @@ ppslrswmo
 ppsp
 ppswo
 practicebetter
+precede
 prefixbox
 preligens
 prelim
 premia
+premiertruck
 prescriptivedata
 prestashop
 prestigedevelopment
@@ -10035,7 +10108,6 @@ rocketcommunications
 rocketlawyer
 rocketpharma
 rocketrip
-rocketship
 rockset
 rockymountainprep
 roger
@@ -10140,7 +10212,6 @@ sesame
 sevenbridges
 sewerai
 sfcg
-sfeir
 shadow
 shakepay
 shapertools
@@ -10164,6 +10235,7 @@ sightviewsoftware
 signal
 signalfx
 signinsolutions
+sila
 silasg
 silo
 silvercar
@@ -10211,6 +10283,7 @@ snowplowanalytics
 socialchorus
 socialtables
 softrams
+solestial
 soloavt
 solutionsjournalism
 solutuslegal
@@ -10251,7 +10324,6 @@ sprinto
 spruce
 sprucestreetcompinternships
 sprucesystems
-sprymethods
 sqreen-2
 sta
 stable
@@ -10284,6 +10356,7 @@ stoic
 stormforge
 storygrounds
 storyprotocol
+straighterline
 strapi
 streetcontext
 streetlightdata
@@ -10390,7 +10463,6 @@ tenderly
 tendermint
 tensorwave
 tenstorrent
-teramind
 terazo
 terminus
 termius
@@ -10441,6 +10513,7 @@ thewanderlustgroup
 thewire-media
 thezebra
 thinair
+thinkahead
 thinkcyte
 thinkful
 thinkhr
@@ -10470,6 +10543,7 @@ titan
 titanx
 titmouse
 tivix
+tkda
 tlnt
 todaytixgroup
 token
@@ -10513,6 +10587,7 @@ treecard
 trela
 trella
 trengobv
+tribe-payments
 trilogyfederal
 trio
 trip-ninja
@@ -10537,7 +10612,6 @@ trusttoken
 trustyou
 truveris
 trycourier
-tryjeeves
 tryriot
 tubularlabs
 tuftandneedle
@@ -10595,6 +10669,7 @@ utopialabs
 utvate
 v2sa
 valence
+valiantys
 valinor
 valoremreply
 vannevarlabs-2
@@ -10645,6 +10720,7 @@ vir
 virtuous
 virtus
 visby
+viseven
 visier
 visioncritical
 vistarmedia-2
@@ -10721,6 +10797,8 @@ workos
 workramp
 woven-planet
 wristcheck
+wwprosolutions
+wyetechllc
 wyld
 wyze
 x1creditcard
@@ -10731,6 +10809,7 @@ xfers
 xilis
 xmodesocial
 xometry
+xsolla
 xxartists
 yardzen
 yassir
@@ -10769,8 +10848,10 @@ zinccollective
 zipari
 zipongo
 zivaro
+zocks
 zoomer
 zoomprop
+zopa
 zotecpartners
 zowie
 zumper
@@ -10778,7 +10859,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1082)
+## ashby (1081)
 mercury
 together
 replicate
@@ -11293,7 +11374,6 @@ k2space
 k42
 kalder
 kalos
-katana
 keel
 keep
 keeper
