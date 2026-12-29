@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7811)
+## greenhouse (7747)
 hingehealth
 maven
 spring
@@ -218,146 +218,82 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akidolabs
 akoya
 akriveiatherapeutics
-akuity
-alamarbiosciences
-alayacare
 alby
 alchemy
 alcority
-alertmedia
-alethea
 alexispointe
-alfredbeneschco
-algolia
 align
-align46
-aligned
 alignerr
-alku
-alkujobs
 alkymi
 allakos
 allarahealth
 allbirds
 allbirdsretail
 allbooked
-allcareers
 allconnect
 allegro
 allencontrolsystems
-allenintegratedsolutions
 allergandatalabs
 alleycorp
-alliancedefendingfreedom
 alliedglobalmarketing
-allinc
 allinternal
-alloy
 allscripts
-alltrna
 allturtles
-allwebleads
-allworthfinancial
 alma
 alma31
 aloft
-alohacollection
-aloyoga
-alpaca
 alpenlabs
-alpha9oncology
 alphaalternatives
 alphaawmeur
-alphagrepsecurities
 alphahawaii
-alphalion
-alphapublicschools
-alphasense
-alphasensehelsinki
-alphasenseindia
-alphasights
-alphasightsresumedrop
-alphataraxia
-alpineeagle
 alpineinternships
 alpineinvestors
 alt
 altamirafreelance
-altamiratechnologies
 altanaai
-altentechnologyusa
 alteradigitalhealth
 alteradigitalhealthcanada
 alteradigitalhealthindia
 alterahealth
-altisales
 altium
 alto
 altoira
-altoslabs
 altovita
 altpep
 altro
-altruist
 altruistiq
 altscore
-alu
-aluinternalopenings
 alumis
-alumniventures
-alvys
 alx
-alxafrica
-amaehealth
-amarok
 amb
-ambercharterschools
 ambiencehealthcare
 ambient
 ambientai
 ambiententerprises
-ambiqmicroinc
 ambit
 amcrawfordinc
 amdaris
 amedigital
-ameelio
-amendconsulting
 amenitiz
 americaneedsyou
-americanfloodcoalition
-americaninstitutesforresearch
 americanmarketingassociation
 americannational
 americaspromisealliance
 amika
 aminohealth
 amitechsolutions
-amity
-amnh
-amoriabond
 amount
-amperesand
-amperity
-amperon
 ampersand
 ampla
 amplehair
-amplemarket
 ampliform
-ampsortation
 amra
 amtrav
 amun
 amwell
-amylyx
 anaconda
-analyst1
-analyticservicesinc
-anaplan
 anchanto
 anchorage
 anchorpoint
@@ -7814,7 +7750,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3031)
+## lever (3026)
 netflix
 spotify
 shopify
@@ -7869,6 +7805,7 @@ zushealth
 1910genetics
 1password
 21
+21hhs
 2a
 2brains
 3box
@@ -8160,7 +8097,6 @@ bedrockocean
 beemenergy
 beetalents
 bellhops
-bellwetheram-2
 belong
 belonghome
 benchsci
@@ -8183,7 +8119,6 @@ biggergames
 bigtime
 bill
 bimone
-binance
 binti
 biobot
 bioenergydevco
@@ -8456,7 +8391,6 @@ combo
 commentsold
 common
 common-networks
-commoncause
 commoncode
 commonfuture
 commonlit
@@ -8528,7 +8462,6 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
-cscgeneration-2
 culturetrip
 curbio
 curefit
@@ -8594,6 +8527,7 @@ devcycle
 device42
 devoted
 devsoftam
+dexcarehealth
 dgraph
 diamondage3d
 didi-global
@@ -8765,7 +8699,6 @@ fevo
 ffws
 fiddlerlabs
 fieldnation
-figfinancial
 fightcamp
 figma
 financeinabox
@@ -8998,6 +8931,7 @@ harvest-2
 hash
 hatch
 hatchcard
+hatchit
 haus
 hawkemedia
 hazelanalytics
@@ -9468,7 +9402,6 @@ mattermost
 matterport
 matters
 matterworks
-max-retail
 maxmind
 mbcapital
 mbrdna
@@ -9955,7 +9888,6 @@ qredo
 qsic
 qualified
 qualtekservices
-quandri
 quantcast
 quantgene
 quantlabs
@@ -9963,7 +9895,6 @@ quantumcircuits
 quantumworkplace
 quartet
 quartethealth
-quenchwater
 quicknode
 quidd
 quidel
@@ -10104,6 +10035,7 @@ rocketcommunications
 rocketlawyer
 rocketpharma
 rocketrip
+rocketship
 rockset
 rockymountainprep
 roger
@@ -10204,11 +10136,11 @@ sentibio
 seoulrobotics
 septerna
 seqera
-seranbio
 sesame
 sevenbridges
 sewerai
 sfcg
+sfeir
 shadow
 shakepay
 shapertools
@@ -10319,6 +10251,7 @@ sprinto
 spruce
 sprucestreetcompinternships
 sprucesystems
+sprymethods
 sqreen-2
 sta
 stable
@@ -10393,7 +10326,6 @@ swiggy
 swimply
 swingvision
 swiss-mile
-swissblock
 switchboardsoftware
 swoopapp
 swordhealth
@@ -10558,7 +10490,6 @@ toplinepro
 torch
 toruslabs
 totalexpert
-tovala
 traackr
 traba
 trace3
@@ -10606,6 +10537,7 @@ trusttoken
 trustyou
 truveris
 trycourier
+tryjeeves
 tryriot
 tubularlabs
 tuftandneedle
@@ -10678,6 +10610,7 @@ vedadata
 veefriends
 veho
 veir
+veonhq
 verafin
 vericred
 verisart
@@ -10685,7 +10618,6 @@ veritasinv
 verity
 vero
 versana
-versapay
 verse
 verse-medical
 verticalscope
@@ -10748,7 +10680,6 @@ wasabi
 washburn
 washmen
 waterfall
-waterworks
 way
 wayflyer
 wealthfinancialtechnologies
@@ -10847,7 +10778,7 @@ zurigroup
 zuru
 zuva
 
-## ashby (1081)
+## ashby (1082)
 mercury
 together
 replicate
@@ -11751,6 +11682,7 @@ stationlabs
 statsig
 stay22
 stayai
+staycation
 stealthventurecapitalfirm
 stelolabs
 stemma
