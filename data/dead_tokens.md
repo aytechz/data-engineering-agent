@@ -218,12 +218,12 @@ airworks
 aiserajobs
 aisquared
 aiven36
+ajboggs
 akayshaenergy
+akerotherapeutics
 akoya
 akriveiatherapeutics
-akuity
-alamarbiosciences
-alayacare
+alaika
 alby
 alchemy
 alcority
@@ -7814,7 +7814,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3024)
+## lever (3035)
 netflix
 spotify
 shopify
@@ -7897,6 +7897,7 @@ academia
 academy
 acala
 acast
+acceldata
 accesso
 accompanyhealth
 accrue
@@ -7960,6 +7961,7 @@ aleysian
 algolia
 algotive
 alice
+alice-bob
 alictus
 alida
 alignable
@@ -8184,6 +8186,7 @@ bill
 bimone
 binti
 biobot
+biodigital
 bioenergydevco
 biorender
 bird
@@ -8359,7 +8362,7 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cfgi
+cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8477,6 +8480,7 @@ connectassistance
 connectly
 connectrn
 connexiatelerad
+connext-network
 connorgp
 constellation
 contabilizei
@@ -8541,6 +8545,7 @@ cxtsoftware
 cybcube
 cybercare
 cyberfame
+cybourn
 cye
 cyngn
 cyvl-ai
@@ -9505,6 +9510,7 @@ metagood
 metalpay
 metaprisebanking
 metatheory
+metawealth
 meteor
 metlife
 metopera
@@ -9782,6 +9788,7 @@ passportshipping
 pathrise
 patientcolife
 patsnap
+pattern
 pavementcoffee
 pax8
 payabli
@@ -9790,6 +9797,7 @@ payfit
 paymongo
 paystack
 paytmbank
+paytmpayments
 payzen
 pdq
 peachfinance
@@ -10184,6 +10192,7 @@ secondfrontsystems
 section
 secureframe
 securityinnovation
+seedify-fund
 seekai
 seesaw
 seifdn
@@ -10258,6 +10267,7 @@ skygrid
 skypointcloud
 slab
 slang
+slangai
 sleuth
 smarking
 smartadserver
@@ -10448,6 +10458,7 @@ tecton
 tegus
 teikametrics
 teleport
+teller
 tempest
 temporal
 tenderly
