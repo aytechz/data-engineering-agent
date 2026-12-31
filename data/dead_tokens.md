@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7814)
+## greenhouse (7815)
 hingehealth
 maven
 spring
@@ -193,6 +193,7 @@ aevumdefense
 affecttherapeutics
 affiniatherapeutics
 affinity
+affirmedrxpbc
 afterverse
 afterverse31
 agcbiologics
@@ -219,18 +220,18 @@ airworks
 aiserajobs
 aisquared
 aiven36
-ajboggs
 akayshaenergy
-akko
 akoya
 akriveiatherapeutics
-akuity
 akunacapital
+alabamatitleloansinc
 alaika
 alamarbiosciences
+alayacare
 alby
 alchemy
 alcority
+alertmedia
 alethea
 alexispointe
 alfredbeneschco
@@ -7817,7 +7818,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3035)
+## lever (3033)
 netflix
 spotify
 shopify
@@ -7916,7 +7917,6 @@ adaptavist
 adcolony
 addx
 adeptailabs
-adora
 adtech
 adthena
 advancednavigation
@@ -7949,7 +7949,6 @@ airhouse
 airprotein
 airship
 airshipsyndicate
-airslate
 airwallex
 aisafety
 aiwyn
@@ -7973,6 +7972,7 @@ allata
 alliance
 allinbits
 allstripes
+alluxio
 allworknow
 alpineimmunesciences
 altoida
@@ -8220,7 +8220,6 @@ bloomon
 bloomthat
 blox-route
 blueboard
-bluebottlecoffee
 bluecore
 bluedot
 bluejlegal
@@ -8366,7 +8365,6 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8717,9 +8715,9 @@ epicio
 epifi
 episci
 equiphealth
+espace
 esper-3
 espresso
-esrtreit
 estenda
 ethenalabs
 ether-fi
@@ -8867,6 +8865,7 @@ fundera
 fundrise
 fuse
 futurelaboratori
+fwgsolutions
 fynd
 fyusion
 g2i
@@ -9175,6 +9174,7 @@ ionic
 ionicpartners
 iovlabs
 iphi
+ircagroup
 iron_hack
 ironcladapp
 ironnetcybersecurity
@@ -9873,7 +9873,6 @@ pond5
 poplarhomes
 popmenu
 popsa
-popsockets
 portoro
 poshtech
 possiblefinance
@@ -10238,6 +10237,7 @@ sightviewsoftware
 signal
 signalfx
 signinsolutions
+sila
 silasg
 silo
 silvercar
@@ -10796,7 +10796,6 @@ workos
 workramp
 woven-planet
 wristcheck
-wyetechllc
 wyld
 wyze
 x1creditcard
