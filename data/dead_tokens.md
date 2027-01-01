@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7813)
+## greenhouse (7814)
 hingehealth
 maven
 spring
@@ -220,16 +220,17 @@ airworks
 aiserajobs
 aisquared
 aiven36
+ajtutoring
 akayshaenergy
 akoya
 akriveiatherapeutics
-akunacapital
-alabamatitleloansinc
 alaika
+alamarbiosciences
 alayacare
 alby
 alchemy
 alcority
+alertmedia
 alethea
 alexispointe
 alfredbeneschco
@@ -7816,7 +7817,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3035)
+## lever (3038)
 netflix
 spotify
 shopify
@@ -7928,6 +7929,7 @@ affinity
 affirm
 afreshtechnologies
 afterpaytouch
+agatesoftware
 agentnoon
 agerpoint
 agilesearch
@@ -7970,7 +7972,6 @@ allata
 alliance
 allinbits
 allstripes
-alltrails
 alluxio
 allworknow
 alpineimmunesciences
@@ -8256,7 +8257,6 @@ bottlerocketstudios
 boulderingproject
 boulevard
 bound
-bounteous
 boweryfarming
 box
 brainnest
@@ -8365,7 +8365,6 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
-cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8469,6 +8468,7 @@ companyon
 compasslexecon
 complex
 comply
+componentrepairtechnologies
 composer
 compound-2
 comtravo
@@ -8533,6 +8533,7 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
+cscgeneration-2
 culturetrip
 curbio
 curefit
@@ -8595,6 +8596,7 @@ desbytech
 descript-2
 designpickle
 desmos
+despegar
 devcycle
 device42
 devoted
@@ -9582,6 +9584,7 @@ mrss
 mryum
 multiversx
 munichelectrification
+murgadoautomotive
 myassurehealth
 mycelium
 myodetox
@@ -9610,6 +9613,7 @@ nesthealth
 nestig
 nesto
 nestwealth
+netlight
 netvirta
 neuralink
 neurolabs-ai
@@ -9797,6 +9801,7 @@ payfit
 paymongo
 paystack
 paytmbank
+paytmpayments
 payzen
 pdq
 peachfinance
@@ -10795,7 +10800,6 @@ workos
 workramp
 woven-planet
 wristcheck
-wyetechllc
 wyld
 wyze
 x1creditcard
