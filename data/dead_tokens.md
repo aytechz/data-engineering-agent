@@ -222,10 +222,10 @@ aisquared
 aiven36
 ajtutoring
 akayshaenergy
+akidolabs
 akoya
 akriveiatherapeutics
-alaika
-alamarbiosciences
+alabamatitleloansinc
 alayacare
 alby
 alchemy
@@ -7817,7 +7817,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3038)
+## lever (3031)
 netflix
 spotify
 shopify
@@ -7929,7 +7929,6 @@ affinity
 affirm
 afreshtechnologies
 afterpaytouch
-agatesoftware
 agentnoon
 agerpoint
 agilesearch
@@ -8468,7 +8467,6 @@ companyon
 compasslexecon
 complex
 comply
-componentrepairtechnologies
 composer
 compound-2
 comtravo
@@ -8533,7 +8531,6 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
-cscgeneration-2
 culturetrip
 curbio
 curefit
@@ -8596,7 +8593,6 @@ desbytech
 descript-2
 designpickle
 desmos
-despegar
 devcycle
 device42
 devoted
@@ -9584,7 +9580,6 @@ mrss
 mryum
 multiversx
 munichelectrification
-murgadoautomotive
 myassurehealth
 mycelium
 myodetox
@@ -9613,7 +9608,6 @@ nesthealth
 nestig
 nesto
 nestwealth
-netlight
 netvirta
 neuralink
 neurolabs-ai
@@ -9801,7 +9795,6 @@ payfit
 paymongo
 paystack
 paytmbank
-paytmpayments
 payzen
 pdq
 peachfinance
