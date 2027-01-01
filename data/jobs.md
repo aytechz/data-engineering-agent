@@ -1,8 +1,8 @@
 # Data Engineering Jobs Feed
 
-_Last updated: 2027-01-01 00:33 UTC_
+_Last updated: 2027-01-01 08:17 UTC_
 
-Showing the 159 most recently discovered matching jobs.
+Showing the 158 most recently discovered matching jobs.
 
 Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 
@@ -76,7 +76,6 @@ Tags: 🏥 healthcare · 🤖 AI/ML · ⚡ energy
 - **[Senior Data Platform Engineer II (Snowflake)](https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397)** at **aledade** — Remote, United States 🏥 · `databricks, snowflake` · _lever_
 - **[Principal Software Engineer - Data Platform](https://jobs.lever.co/arcadia/aa78369b-9316-4b22-9456-f2ae791f4e27)** at **arcadia** — Remote (USA) 🏥 · _lever_
 - **[Senior Data Engineer](https://jobs.lever.co/bluesight/eb53be34-14ee-4bec-9edb-bcd65136c989)** at **bluesight** — United States - Remote 🏥 · _lever_
-- **[Lead Data Architect](https://jobs.lever.co/bounteous/b56c2df1-8655-46cd-a62a-f64e07798471)** at **bounteous** — United States · `databricks, snowflake, sql` · _lever_
 - **[Staff/Principal Machine Learning Engineer -Gen AI, Machine Learning, Graph ML, Big Data(10030)](https://jobs.lever.co/extremenetworks/6dfcbfe3-0718-4701-b44e-7d4773b5fde7)** at **extremenetworks** — United States 🤖 · _lever_
 - **[Sr./Staff Data Engineer](https://jobs.lever.co/fireworkhq/fc83602f-ef15-4ea6-bcfe-f3e928efc243)** at **fireworkhq** — San Mateo, California · _lever_
 - **[SDET, Data Platform](https://jobs.lever.co/floqast/84e82d03-4391-43e3-a800-fa2a87e74d70)** at **floqast** — San Jose, California · _lever_
