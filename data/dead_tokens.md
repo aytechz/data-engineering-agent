@@ -221,12 +221,12 @@ aiserajobs
 aisquared
 aiven36
 akayshaenergy
-akerotherapeutics
+akko
 akoya
 akqa
 akriveiatherapeutics
-alabamatitleloansinc
-alaika
+akunacapital
+alamarbiosciences
 alby
 alchemy
 alcority
@@ -7817,7 +7817,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3032)
+## lever (3034)
 netflix
 spotify
 shopify
@@ -9344,6 +9344,7 @@ levvel
 lexingtonmedical
 liberatii
 lifen
+lifestance
 lightci
 lillio
 limberhealth
@@ -9640,6 +9641,7 @@ nimbus
 nio
 nisum
 nithio
+nitra
 njstateofficeofinnovation
 noblereach
 noibutechnologies
@@ -10512,7 +10514,6 @@ thewanderlustgroup
 thewire-media
 thezebra
 thinair
-thinkahead
 thinkcyte
 thinkful
 thinkhr
@@ -10804,6 +10805,7 @@ xfers
 xilis
 xmodesocial
 xometry
+xsolla
 xxartists
 yardzen
 yassir
