@@ -1,7 +1,7 @@
 # Tokens that returned 0 jobs in the last run.
 # Review and remove from companies_*.txt if persistently dead.
 
-## greenhouse (7814)
+## greenhouse (7813)
 hingehealth
 maven
 spring
@@ -220,13 +220,12 @@ airworks
 aiserajobs
 aisquared
 aiven36
-ajtutoring
 akayshaenergy
-akidolabs
 akoya
 akriveiatherapeutics
-alabamatitleloansinc
-alayacare
+akuity
+alaika
+alamarbiosciences
 alby
 alchemy
 alcority
@@ -7817,7 +7816,7 @@ zynga
 zyngacareers
 zyngaearlycareers
 
-## lever (3031)
+## lever (3037)
 netflix
 spotify
 shopify
@@ -8364,6 +8363,8 @@ cerevel-2
 certifid
 certifyos
 cesiumastro
+cfgi
+cgsfederal
 chain
 chainlink
 chamberofprogress
@@ -8531,6 +8532,7 @@ crusoeenergy
 cruxinformatics
 crypto-innovation
 csaassociates
+cscgeneration-2
 culturetrip
 curbio
 curefit
@@ -9464,6 +9466,7 @@ massschoolbuildings
 mastreforestation
 mastrics
 masygroup
+matchgroup
 mathpresso
 matrixpartners
 mattermark
@@ -10171,6 +10174,7 @@ scalemicrogridsolutions
 scanifly
 scanlinevfx
 schibsted
+schmidt-entities
 scholarsoffinance
 schoolhouseworld
 scienceexchange
@@ -10655,6 +10659,7 @@ upmetrics
 upside
 upstox
 upwork
+usasurveyjob
 usecipher
 useinsider
 useloom
